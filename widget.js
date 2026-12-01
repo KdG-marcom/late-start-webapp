@@ -348,7 +348,7 @@
 
   // ---------- Google Analytics ----------
   // Volgens het meetplan van KdG (tabblad GA4): elk event heet "click", met click_type, user_story en language,
-  // en waar het kan course_name, course_theme, education_type, starting_periods en click_text.
+  // en voor een opleiding course_name, education_type en course_theme.
   // Op kdg.be wordt GA4 geladen via Google Tag Manager; een gtag-event komt daar alleen aan met send_to.
   const GA_ID = "G-FC41D99GMS";
   const GA_USER_STORY = "Studiekiezer";
@@ -360,43 +360,29 @@
       else { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({ event: "late_start_webapp" }, p)); }
     } catch (e) { /* Analytics mag de webapp nooit breken */ }
   }
-  // education_type en starting_periods gebruiken de waarden van de website (taxonomie vb_education_type en vb_starting_periods),
-  // niet die van Airtable, zodat ze overeenkomen met de andere events op kdg.be.
+  // education_type gebruikt de waarden van de website (taxonomie vb_education_type), niet die van Airtable,
+  // zodat het overeenkomt met de andere events op kdg.be.
   const GA_EDUCATION_TYPE = { "Professionele bachelor": "Bachelor", "Educatieve bachelor": "Educatieve bachelor", "Academische bachelor": "Academische bachelor", "Graduaat": "Graduate (HBO5)" };
   const oplParams = o => o ? { course_name: o.naam, education_type: GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, course_theme: state.thema || (o.themas || [])[0] } : {};
-  // Welke stap hoort bij welke knop
-  const GA_STAP = {
-    toPick: () => ["late_start_q1"], toQ2: () => ["late_start_q1"],
-    toQ3: () => ["late_start_q2"], toVoor: () => ["late_start_q3"],
-    toThema: () => [state.screen === "q2" ? "late_start_q2" : "late_start_q3"],
-    toC: () => ["late_start_dont_know", { course_theme: state.thema }],
-    chooseThema: i => ["late_start_theme", { course_theme: THEMA_NAMEN[i] }],
-    chooseFromThema: i => ["late_start_course", oplParams(THEMAS[state.thema][i])],
-    chooseOpl: i => ["late_start_course", oplParams(LIJST[i])],
-    chooseVoor: () => ["late_start_previous_course"],
-    startNuA: () => ["late_start_start_moment", Object.assign({ starting_periods: "Februari" }, oplParams(state.opleiding))],
-    startSeptA: () => ["late_start_start_moment", Object.assign({ starting_periods: "September" }, oplParams(state.opleiding))],
-    startNuB: () => ["late_start_start_moment", { starting_periods: "Februari" }],
-    startSeptB: () => ["late_start_start_moment", { starting_periods: "September" }]
-  };
-  const tekstVan = el => (el.querySelector(".opl-nm") || el).textContent.replace(/\s+/g, " ").trim();
+  // Twee metingen, elk zonder dubbel tellen binnen één paginabezoek:
+  // 1) de webapp is gebruikt (eerste klik), 2) welke opleiding iemand bekijkt (één keer per opleiding).
+  let gebruikt = false; const geteld = {};
+  function meldGebruik() { if (gebruikt) return; gebruikt = true; meld("late_start_webapp"); }
+  function meldOpleiding(o) { if (!o || geteld[o.id]) return; geteld[o.id] = true; meld("late_start_course", oplParams(o)); }
 
   app.addEventListener("click", e => {
-    // Links en knoppen die de webapp verlaten: mail naar de SLC'er of een andere pagina
+    // Klik op "Stuur een mail" of een link in een blokje van een aansluitende opleiding: die opleiding registreren
     const l = e.target.closest("a[href]");
-    if (l && app.contains(l)) {
-      const k = l.closest("[data-opl]"); const o = k ? OPL[k.dataset.opl] : state.opleiding;
-      const isMail = /^mailto:/.test(l.getAttribute("href"));
-      meld(isMail ? "late_start_mail" : "late_start_link", Object.assign({ click_text: isMail ? T("slcKnop") : tekstVan(l) }, oplParams(o)));
-      return;
-    }
+    if (l && app.contains(l)) { meldGebruik(); const k = l.closest("[data-opl]"); if (k) meldOpleiding(OPL[k.dataset.opl]); return; }
     const b = e.target.closest("[data-act]");
     if (!b || !app.contains(b)) return;
+    meldGebruik();
     const a = b.dataset.act;
     if (a === "back") return back();
     if (a === "restart") return restart();
     const i = b.dataset.i !== undefined ? Number(b.dataset.i) : undefined;
-    if (GA_STAP[a]) { const s = GA_STAP[a](i); meld(s[0], Object.assign({ click_text: tekstVan(b) }, s[1] || {})); }
+    if (a === "chooseOpl") meldOpleiding(LIJST[i]);
+    if (a === "chooseFromThema") meldOpleiding(THEMAS[state.thema][i]);
     acts[a](i);
   });
 

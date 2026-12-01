@@ -125,27 +125,19 @@ Regels die met `_` beginnen, zijn uitleg en doen niets.
 
 ## Google Analytics
 
-De webapp volgt het meetplan van KdG (tabblad GA4): elk event heet `click` en krijgt `click_type`, `user_story`
-(`Studiekiezer`) en `language` mee, en waar het kan `click_text`, `course_name`, `course_theme`, `education_type`
-en `starting_periods`.
+De webapp meet twee dingen, volgens het meetplan van KdG (tabblad GA4): elk event heet `click` en krijgt `click_type`,
+`user_story` (`Studiekiezer`) en `language` mee.
 
-| Interactie | `click_type` | Extra parameters |
-|---|---|---|
-| Antwoord op "Weet je al wat je wilt studeren?" | `late_start_q1` | `click_text` (Ja / Nee) |
-| Antwoord op "Heb je hiervoor al … gestudeerd?" | `late_start_q2` | `click_text` |
-| Antwoord op "Wil je iets in dezelfde richting studeren?" | `late_start_q3` | `click_text` |
-| Thema gekozen | `late_start_theme` | `course_theme` |
-| "Ik weet het nog niet" / "Ik twijfel nog" | `late_start_dont_know` | `course_theme` als er al een thema gekozen was |
-| Opleiding gekozen | `late_start_course` | `course_name`, `education_type`, `course_theme` |
-| Vorige opleiding gekozen | `late_start_previous_course` | `click_text` (naam van de vorige opleiding) |
-| Startmoment gekozen | `late_start_start_moment` | `starting_periods` (Februari / September), opleiding indien gekozen |
-| Klik op "Stuur een mail" of het mailadres | `late_start_mail` | opleiding |
-| Klik op een andere link of knop in het resultaat | `late_start_link` | `click_text`, opleiding indien van toepassing |
+| Wat | `click_type` | Extra parameters | Hoe vaak |
+|---|---|---|---|
+| De webapp is gebruikt | `late_start_webapp` | geen | Eén keer per paginabezoek, bij de eerste klik |
+| Een opleiding is bekeken | `late_start_course` | `course_name`, `education_type`, `course_theme` | Eén keer per opleiding per paginabezoek |
 
-`education_type` en `starting_periods` gebruiken de waarden van de website (Bachelor, Educatieve bachelor, Academische bachelor,
-Graduate (HBO5); Februari, September), niet die van Airtable. `course_theme` is het thema uit de webapp (Interessegebied studiekiezers).
+Een opleiding telt als bekeken wanneer iemand ze kiest in een lijst, of wanneer iemand in een blokje met een
+aansluitende opleiding op "Stuur een mail" of "Opleidingspagina" klikt.
 
-"Vorige vraag" en "Opnieuw beginnen" worden niet gemeten. Het aantal gebruikers van de webapp = aantal `late_start_q1`.
+`education_type` gebruikt de waarden van de website (Bachelor, Educatieve bachelor, Academische bachelor, Graduate (HBO5)),
+niet die van Airtable. `course_theme` is het thema uit de webapp (Interessegebied studiekiezers).
 
 Op kdg.be wordt GA4 via Google Tag Manager geladen; daarom stuurt de webapp elk event uitdrukkelijk naar de
 property (`send_to`, zie `GA_ID` in `widget.js`). Zonder analytische cookies vertrekt er niets.
