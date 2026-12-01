@@ -131,8 +131,8 @@ De webapp meet drie dingen, volgens het meetplan van KdG (tabblad GA4): elk even
 | Wat | `click_type` | Extra parameters | Hoe vaak |
 |---|---|---|---|
 | De webapp is gebruikt | `late_start_webapp` | geen | Eén keer per paginabezoek, bij de eerste klik |
-| Een thema is gekozen | `late_start_theme` | `late_start_theme` | Eén keer per thema per paginabezoek |
-| Een opleiding is bekeken | `late_start_course` | `study_area`, `specialisation`, `education_type`, `late_start_theme` | Eén keer per opleiding per paginabezoek |
+| Een thema is gekozen | `late_start_theme` | `late_start_theme_name` | Eén keer per thema per paginabezoek |
+| Een opleiding is bekeken | `late_start_course` | `study_area`, `specialisation`, `education_type`, `late_start_theme_name` | Eén keer per opleiding per paginabezoek |
 
 Een opleiding telt als bekeken wanneer iemand ze kiest in een lijst, of wanneer iemand in een blokje met een
 aansluitende opleiding op "Stuur een mail" of "Opleidingspagina" klikt.
@@ -148,7 +148,7 @@ opleidingspagina (dezelfde gegevens die de site kent) en zet ze als `web` in `da
 
 Is een pagina niet bereikbaar, dan gebruikt de webapp de titel en het type uit Airtable. De log van de Action meldt hoeveel
 pagina's gelezen zijn, waar de titel op de website afwijkt van Airtable en welke pagina's geen gekoppelde opleiding hebben.
-`late_start_theme` is het thema uit de webapp (Interessegebied studiekiezers). Het heet bewust niet `course_theme`: die parameter bevat op kdg.be andere data. Om het in rapporten te zien, moet `late_start_theme` in GA4 als aangepaste dimensie (bereik: gebeurtenis) geregistreerd zijn.
+`late_start_theme_name` is het thema uit de webapp (Interessegebied studiekiezers). Het heet bewust niet `course_theme`: die parameter bevat op kdg.be andere data. Om het in rapporten te zien, moet `late_start_theme_name` in GA4 als aangepaste dimensie (bereik: gebeurtenis) geregistreerd zijn.
 
 Op kdg.be wordt GA4 via Google Tag Manager geladen; daarom stuurt de webapp elk event uitdrukkelijk naar de
 property (`send_to`, zie `GA_ID` in `widget.js`). Zonder analytische cookies vertrekt er niets.
