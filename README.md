@@ -138,9 +138,12 @@ en `starting_periods`.
 | "Ik weet het nog niet" / "Ik twijfel nog" | `late_start_dont_know` | `course_theme` als er al een thema gekozen was |
 | Opleiding gekozen | `late_start_course` | `course_name`, `education_type`, `course_theme` |
 | Vorige opleiding gekozen | `late_start_previous_course` | `click_text` (naam van de vorige opleiding) |
-| Startmoment gekozen | `late_start_start_moment` | `starting_periods` (februari / september), opleiding indien gekozen |
+| Startmoment gekozen | `late_start_start_moment` | `starting_periods` (Februari / September), opleiding indien gekozen |
 | Klik op "Stuur een mail" of het mailadres | `late_start_mail` | opleiding |
 | Klik op een andere link of knop in het resultaat | `late_start_link` | `click_text`, opleiding indien van toepassing |
+
+`education_type` en `starting_periods` gebruiken de waarden van de website (Bachelor, Educatieve bachelor, Academische bachelor,
+Graduate (HBO5); Februari, September), niet die van Airtable. `course_theme` is het thema uit de webapp (Interessegebied studiekiezers).
 
 "Vorige vraag" en "Opnieuw beginnen" worden niet gemeten. Het aantal gebruikers van de webapp = aantal `late_start_q1`.
 

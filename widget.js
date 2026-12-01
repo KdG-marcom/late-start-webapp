@@ -360,7 +360,10 @@
       else { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({ event: "late_start_webapp" }, p)); }
     } catch (e) { /* Analytics mag de webapp nooit breken */ }
   }
-  const oplParams = o => o ? { course_name: o.naam, education_type: o.soort || o.type, course_theme: state.thema || (o.themas || [])[0] } : {};
+  // education_type en starting_periods gebruiken de waarden van de website (taxonomie vb_education_type en vb_starting_periods),
+  // niet die van Airtable, zodat ze overeenkomen met de andere events op kdg.be.
+  const GA_EDUCATION_TYPE = { "Professionele bachelor": "Bachelor", "Educatieve bachelor": "Educatieve bachelor", "Academische bachelor": "Academische bachelor", "Graduaat": "Graduate (HBO5)" };
+  const oplParams = o => o ? { course_name: o.naam, education_type: GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, course_theme: state.thema || (o.themas || [])[0] } : {};
   // Welke stap hoort bij welke knop
   const GA_STAP = {
     toPick: () => ["late_start_q1"], toQ2: () => ["late_start_q1"],
@@ -371,10 +374,10 @@
     chooseFromThema: i => ["late_start_course", oplParams(THEMAS[state.thema][i])],
     chooseOpl: i => ["late_start_course", oplParams(LIJST[i])],
     chooseVoor: () => ["late_start_previous_course"],
-    startNuA: () => ["late_start_start_moment", Object.assign({ starting_periods: "februari" }, oplParams(state.opleiding))],
-    startSeptA: () => ["late_start_start_moment", Object.assign({ starting_periods: "september" }, oplParams(state.opleiding))],
-    startNuB: () => ["late_start_start_moment", { starting_periods: "februari" }],
-    startSeptB: () => ["late_start_start_moment", { starting_periods: "september" }]
+    startNuA: () => ["late_start_start_moment", Object.assign({ starting_periods: "Februari" }, oplParams(state.opleiding))],
+    startSeptA: () => ["late_start_start_moment", Object.assign({ starting_periods: "September" }, oplParams(state.opleiding))],
+    startNuB: () => ["late_start_start_moment", { starting_periods: "Februari" }],
+    startSeptB: () => ["late_start_start_moment", { starting_periods: "September" }]
   };
   const tekstVan = el => (el.querySelector(".opl-nm") || el).textContent.replace(/\s+/g, " ").trim();
 
