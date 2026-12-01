@@ -137,8 +137,11 @@ De webapp meet drie dingen, volgens het meetplan van KdG (tabblad GA4): elk even
 Een opleiding telt als bekeken wanneer iemand ze kiest in een lijst, of wanneer iemand in een blokje met een
 aansluitende opleiding op "Stuur een mail" of "Opleidingspagina" klikt.
 
-`education_type` gebruikt de waarden van de website (Bachelor, Educatieve bachelor, Academische bachelor, Graduate (HBO5)),
-niet die van Airtable. `course_theme` is het thema uit de webapp (Interessegebied studiekiezers).
+`course_name` en `education_type` komen van de opleidingspagina zelf: `build-data.js` leest bij elke run de titel en het
+opleidingstype uit elke opleidingspagina (dezelfde gegevens die de site naar Analytics stuurt) en zet ze als `web` in
+`data.json`. Is een pagina niet bereikbaar, dan gebruikt de webapp de titel en het type uit Airtable. De log van de Action
+meldt hoeveel pagina's gelezen zijn en waar de titel op de website afwijkt van Airtable.
+`course_theme` is het thema uit de webapp (Interessegebied studiekiezers).
 
 Op kdg.be wordt GA4 via Google Tag Manager geladen; daarom stuurt de webapp elk event uitdrukkelijk naar de
 property (`send_to`, zie `GA_ID` in `widget.js`). Zonder analytische cookies vertrekt er niets.

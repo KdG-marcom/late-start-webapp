@@ -139,6 +139,34 @@ function bouw({ opl, voor, contacten, types, jaren }, extraInLijst = []) {
   return { updated: new Date().toISOString(), opleidingen: lijst, vooropleidingen };
 }
 
+/** Haalt uit de HTML van een opleidingspagina de titel en het opleidingstype zoals de website ze zelf naar Analytics stuurt. */
+function leesPagina(html) {
+  const t = /"entityTitle":"((?:[^"\\]|\\.)*)"/.exec(html);
+  if (!t) return null;
+  const e = /"vb_education_type":\{([^}]*)\}/.exec(html);
+  const types = e ? [...e[1].matchAll(/"\d+":"((?:[^"\\]|\\.)*)"/g)].map(m => JSON.parse('"' + m[1] + '"')) : [];
+  return { naam: JSON.parse('"' + t[1] + '"').trim(), type: types.join(', ') };
+}
+
+/**
+ * Vult bij elke opleiding "web" aan: naam en type zoals op de opleidingspagina zelf (voor Google Analytics).
+ * Lukt een pagina niet, dan blijft "web" weg en gebruikt de webapp de waarden uit Airtable.
+ */
+async function vulWebAan(opleidingen) {
+  const rij = opleidingen.filter(o => o.url);
+  let ok = 0;
+  const een = async o => {
+    try {
+      const res = await fetch(o.url, { headers: { 'User-Agent': 'KdG late-start-webapp (github.com/KdG-marcom/late-start-webapp)' }, signal: AbortSignal.timeout(15000) });
+      if (!res.ok) return;
+      const w = leesPagina(await res.text());
+      if (w && w.naam) { o.web = w; ok++; }
+    } catch (e) { /* pagina niet bereikbaar: Airtable-waarden blijven gelden */ }
+  };
+  for (let i = 0; i < rij.length; i += 6) await Promise.all(rij.slice(i, i + 6).map(een));
+  return { ok, totaal: rij.length };
+}
+
 async function fetchAll(table, velden) {
   const TOKEN = process.env.AIRTABLE_TOKEN;
   let records = [], offset;
@@ -173,17 +201,26 @@ async function main() {
     fetchAll(CONTACT.table, velden(CONTACT)), fetchAll(TYPE.table, velden(TYPE)), fetchAll(AJ.table, velden(AJ))
   ]);
   const out = bouw({ opl, voor, contacten, types, jaren }, (inhoud.extraInLijst || {}).opleidingen || []);
+  // Naam en type van de opleidingspagina's zelf ophalen (voor Google Analytics). Lukt dat nergens, dan de vorige waarden behouden.
+  const web = await vulWebAan(out.opleidingen);
+  if (web.ok === 0 && fs.existsSync('data.json')) {
+    try { const oud = {}; JSON.parse(fs.readFileSync('data.json', 'utf8')).opleidingen.forEach(o => { if (o.web) oud[o.id] = o.web; });
+      out.opleidingen.forEach(o => { if (oud[o.id]) o.web = oud[o.id]; }); } catch (e) { /* geen vorige data */ }
+  }
   // Veiligheid: een lege of bijna lege uitkomst wijst op een fout; dan de vorige data.json laten staan.
   if (out.opleidingen.length < 20) throw new Error(`Slechts ${out.opleidingen.length} opleidingen gevonden; data.json niet overschreven.`);
   fs.writeFileSync('data.json', JSON.stringify(out, null, 1));
   const zonderMail = out.opleidingen.filter(o => o.lijst && !o.mail).map(o => o.naam);
   console.log(`data.json geschreven: ${out.opleidingen.length} opleidingen (${out.opleidingen.filter(o => o.lijst).length} in de keuzelijsten), ${out.vooropleidingen.length} vooropleidingen.`);
   if (zonderMail.length) console.log('Zonder SLC-mailadres: ' + zonderMail.join(', '));
+  console.log(`Opleidingspagina's gelezen voor Analytics: ${web.ok} van ${web.totaal}.`);
+  const andereNaam = out.opleidingen.filter(o => o.web && o.web.naam !== o.naam).map(o => `${o.naam} -> ${o.web.naam}`);
+  if (andereNaam.length) console.log('Titel op de website wijkt af van Airtable: ' + andereNaam.join('; '));
   // Namen in inhoud.json die niet (meer) overeenkomen met een opleiding in Airtable
   const namen = new Set(out.opleidingen.map(o => o.naam.toLowerCase()));
   const onbekend = [...new Set((inhoud.uitzonderingen || []).flatMap(u => u.opleidingen || []).concat((inhoud.extraInLijst || {}).opleidingen || []))].filter(n => !namen.has(String(n).trim().toLowerCase()));
   if (onbekend.length) console.log('LET OP, niet gevonden in Airtable (controleer de schrijfwijze in inhoud.json): ' + onbekend.join(', '));
 }
 
-module.exports = { bouw, toonNaam, leesInhoud };
+module.exports = { bouw, toonNaam, leesInhoud, leesPagina };
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });

@@ -360,10 +360,11 @@
       else { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({ event: "late_start_webapp" }, p)); }
     } catch (e) { /* Analytics mag de webapp nooit breken */ }
   }
-  // education_type gebruikt de waarden van de website (taxonomie vb_education_type), niet die van Airtable,
-  // zodat het overeenkomt met de andere events op kdg.be.
+  // course_name en education_type komen van de opleidingspagina zelf (o.web, opgehaald door build-data.js), zodat ze
+  // overeenkomen met de andere events op kdg.be. Ontbreekt o.web, dan gelden de waarden uit Airtable met deze vertaling.
   const GA_EDUCATION_TYPE = { "Professionele bachelor": "Bachelor", "Educatieve bachelor": "Educatieve bachelor", "Academische bachelor": "Academische bachelor", "Graduaat": "Graduate (HBO5)" };
-  const oplParams = o => o ? { course_name: o.naam, education_type: GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, course_theme: state.thema || (o.themas || [])[0] } : {};
+  const oplParams = o => { if (!o) return {}; const w = o.web || {};
+    return { course_name: w.naam || o.naam, education_type: w.type || GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, course_theme: state.thema || (o.themas || [])[0] }; };
   // Twee metingen, elk zonder dubbel tellen binnen één paginabezoek:
   // 1) de webapp is gebruikt (eerste klik), 2) welk thema iemand kiest (één keer per thema),
   // 3) welke opleiding iemand bekijkt (één keer per opleiding).
