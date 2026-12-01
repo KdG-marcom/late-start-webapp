@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:39:52.979Z",
+ "updated": "2026-12-01T11:44:11.103Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -508,7 +508,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -570,7 +570,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": "International Business Management"
+    "opleiding": ""
    }
   },
   {
@@ -603,7 +603,7 @@
    "web": {
     "naam": "Global Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -631,7 +631,7 @@
    "web": {
     "naam": "Grafisch Ontwerp",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -835,7 +835,7 @@
    "web": {
     "naam": "International Entrepreneurship",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -893,7 +893,7 @@
    "web": {
     "naam": "Juweelontwerp en Edelsmeedkunst",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -923,7 +923,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1271,7 +1271,7 @@
    "web": {
     "naam": "Maatschappelijke Advisering",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Sociaal Werk"
    }
   },
   {
@@ -1517,7 +1517,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -1731,7 +1731,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1984,7 +1984,7 @@
    "web": {
     "naam": "Studio Communicatie-Ontwerp",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -2012,7 +2012,7 @@
    "web": {
     "naam": "Studio Grafische Vormgeving",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -2040,7 +2040,7 @@
    "web": {
     "naam": "Studio Illustratie",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -2068,7 +2068,7 @@
    "web": {
     "naam": "Studio Sieraad",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -2096,7 +2096,7 @@
    "web": {
     "naam": "Studio Vrije Kunst",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -2466,7 +2466,7 @@
    "web": {
     "naam": "Vrije Kunsten",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -2918,7 +2918,8 @@
    "naam": "Bachelor in de orthopedagogie – afstudeerrichting orthopedagogie",
    "soort": "Professionele bachelor",
    "kdg": [
-    "recpzcxhfkg6gkf5p"
+    "recpzcxhfkg6gkf5p",
+    "recIjctpDVPPXjOZo"
    ]
   },
   {
