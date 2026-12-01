@@ -348,7 +348,7 @@
 
   // ---------- Google Analytics ----------
   // Volgens het meetplan van KdG (tabblad GA4): elk event heet "click", met click_type, user_story en language,
-  // en voor een opleiding course_name, education_type en webapp_theme (het thema uit de webapp; bewust niet course_theme,
+  // en voor een opleiding course_name, education_type en late_start_theme (het thema uit de webapp; bewust niet course_theme,
   // want die parameter bevat op kdg.be andere data).
   // Op kdg.be wordt GA4 geladen via Google Tag Manager; een gtag-event komt daar alleen aan met send_to.
   const GA_ID = "G-FC41D99GMS";
@@ -365,13 +365,13 @@
   // overeenkomen met de andere events op kdg.be. Ontbreekt o.web, dan gelden de waarden uit Airtable met deze vertaling.
   const GA_EDUCATION_TYPE = { "Professionele bachelor": "Bachelor", "Educatieve bachelor": "Educatieve bachelor", "Academische bachelor": "Academische bachelor", "Graduaat": "Graduate (HBO5)" };
   const oplParams = o => { if (!o) return {}; const w = o.web || {};
-    return { course_name: w.naam || o.naam, education_type: w.type || GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, webapp_theme: state.thema || (o.themas || [])[0] }; };
+    return { course_name: w.naam || o.naam, education_type: w.type || GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, late_start_theme: state.thema || (o.themas || [])[0] }; };
   // Twee metingen, elk zonder dubbel tellen binnen één paginabezoek:
   // 1) de webapp is gebruikt (eerste klik), 2) welk thema iemand kiest (één keer per thema),
   // 3) welke opleiding iemand bekijkt (één keer per opleiding).
   let gebruikt = false; const geteld = {};
   function meldGebruik() { if (gebruikt) return; gebruikt = true; meld("late_start_webapp"); }
-  function meldThema(t) { if (!t || geteld["thema:" + t]) return; geteld["thema:" + t] = true; meld("late_start_theme", { webapp_theme: t }); }
+  function meldThema(t) { if (!t || geteld["thema:" + t]) return; geteld["thema:" + t] = true; meld("late_start_theme", { late_start_theme: t }); }
   function meldOpleiding(o) { if (!o || geteld[o.id]) return; geteld[o.id] = true; meld("late_start_course", oplParams(o)); }
 
   app.addEventListener("click", e => {
