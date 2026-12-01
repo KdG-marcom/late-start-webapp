@@ -348,7 +348,7 @@
 
   // ---------- Google Analytics ----------
   // Volgens het meetplan van KdG (tabblad GA4): elk event heet "click", met click_type, user_story en language,
-  // en voor een opleiding course_name, education_type en late_start_theme (het thema uit de webapp; bewust niet course_theme,
+  // en voor een opleiding study_area, specialisation, education_type en late_start_theme (het thema uit de webapp; bewust niet course_theme,
   // want die parameter bevat op kdg.be andere data).
   // Op kdg.be wordt GA4 geladen via Google Tag Manager; een gtag-event komt daar alleen aan met send_to.
   const GA_ID = "G-FC41D99GMS";
@@ -361,11 +361,15 @@
       else { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({ event: "late_start_webapp" }, p)); }
     } catch (e) { /* Analytics mag de webapp nooit breken */ }
   }
-  // course_name en education_type komen van de opleidingspagina zelf (o.web, opgehaald door build-data.js), zodat ze
-  // overeenkomen met de andere events op kdg.be. Ontbreekt o.web, dan gelden de waarden uit Airtable met deze vertaling.
+  // De gegevens over de opleiding komen van de opleidingspagina zelf (o.web, opgehaald door build-data.js), zodat ze
+  // overeenkomen met de andere events op kdg.be:
+  //   study_area     = de opleiding waaraan de pagina gekoppeld is (bv. Bedrijfsmanagement)
+  //   specialisation = de titel van de opleidingspagina (bv. Marketing)
+  //   education_type = het type zoals op de website (bv. Bachelor)
+  // Ontbreekt o.web, dan gelden de waarden uit Airtable met deze vertaling voor het type.
   const GA_EDUCATION_TYPE = { "Professionele bachelor": "Bachelor", "Educatieve bachelor": "Educatieve bachelor", "Academische bachelor": "Academische bachelor", "Graduaat": "Graduate (HBO5)" };
-  const oplParams = o => { if (!o) return {}; const w = o.web || {};
-    return { course_name: w.naam || o.naam, education_type: w.type || GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, late_start_theme: state.thema || (o.themas || [])[0] }; };
+  const oplParams = o => { if (!o) return {}; const w = o.web || {}; const titel = w.naam || o.naam;
+    return { study_area: w.opleiding || titel, specialisation: titel, education_type: w.type || GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, late_start_theme: state.thema || (o.themas || [])[0] }; };
   // Twee metingen, elk zonder dubbel tellen binnen één paginabezoek:
   // 1) de webapp is gebruikt (eerste klik), 2) welk thema iemand kiest (één keer per thema),
   // 3) welke opleiding iemand bekijkt (één keer per opleiding).

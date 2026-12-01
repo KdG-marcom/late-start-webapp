@@ -132,15 +132,22 @@ De webapp meet drie dingen, volgens het meetplan van KdG (tabblad GA4): elk even
 |---|---|---|---|
 | De webapp is gebruikt | `late_start_webapp` | geen | Eén keer per paginabezoek, bij de eerste klik |
 | Een thema is gekozen | `late_start_theme` | `late_start_theme` | Eén keer per thema per paginabezoek |
-| Een opleiding is bekeken | `late_start_course` | `course_name`, `education_type`, `late_start_theme` | Eén keer per opleiding per paginabezoek |
+| Een opleiding is bekeken | `late_start_course` | `study_area`, `specialisation`, `education_type`, `late_start_theme` | Eén keer per opleiding per paginabezoek |
 
 Een opleiding telt als bekeken wanneer iemand ze kiest in een lijst, of wanneer iemand in een blokje met een
 aansluitende opleiding op "Stuur een mail" of "Opleidingspagina" klikt.
 
-`course_name` en `education_type` komen van de opleidingspagina zelf: `build-data.js` leest bij elke run de titel en het
-opleidingstype uit elke opleidingspagina (dezelfde gegevens die de site naar Analytics stuurt) en zet ze als `web` in
-`data.json`. Is een pagina niet bereikbaar, dan gebruikt de webapp de titel en het type uit Airtable. De log van de Action
-meldt hoeveel pagina's gelezen zijn en waar de titel op de website afwijkt van Airtable.
+De gegevens over de opleiding komen van de opleidingspagina zelf: `build-data.js` leest ze bij elke run uit elke
+opleidingspagina (dezelfde gegevens die de site kent) en zet ze als `web` in `data.json`.
+
+| Parameter | Inhoud | Voorbeeld |
+|---|---|---|
+| `study_area` | De opleiding waaraan de pagina op de website gekoppeld is; staat er geen, dan de paginatitel | Bedrijfsmanagement |
+| `specialisation` | De titel van de opleidingspagina | Marketing |
+| `education_type` | Het opleidingstype zoals op de website | Bachelor |
+
+Is een pagina niet bereikbaar, dan gebruikt de webapp de titel en het type uit Airtable. De log van de Action meldt hoeveel
+pagina's gelezen zijn, waar de titel op de website afwijkt van Airtable en welke pagina's geen gekoppelde opleiding hebben.
 `late_start_theme` is het thema uit de webapp (Interessegebied studiekiezers). Het heet bewust niet `course_theme`: die parameter bevat op kdg.be andere data. Om het in rapporten te zien, moet `late_start_theme` in GA4 als aangepaste dimensie (bereik: gebeurtenis) geregistreerd zijn.
 
 Op kdg.be wordt GA4 via Google Tag Manager geladen; daarom stuurt de webapp elk event uitdrukkelijk naar de

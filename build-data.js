@@ -139,13 +139,16 @@ function bouw({ opl, voor, contacten, types, jaren }, extraInLijst = []) {
   return { updated: new Date().toISOString(), opleidingen: lijst, vooropleidingen };
 }
 
-/** Haalt uit de HTML van een opleidingspagina de titel en het opleidingstype zoals de website ze zelf naar Analytics stuurt. */
+/** Haalt uit de HTML van een opleidingspagina de titel, het opleidingstype en de gekoppelde opleiding, zoals de website ze zelf kent. */
 function leesPagina(html) {
   const t = /"entityTitle":"((?:[^"\\]|\\.)*)"/.exec(html);
   if (!t) return null;
   const e = /"vb_education_type":\{([^}]*)\}/.exec(html);
   const types = e ? [...e[1].matchAll(/"\d+":"((?:[^"\\]|\\.)*)"/g)].map(m => JSON.parse('"' + m[1] + '"')) : [];
-  return { naam: JSON.parse('"' + t[1] + '"').trim(), type: types.join(', ') };
+  // De opleiding (diploma) waaraan de pagina op de website gekoppeld is, bv. "Bedrijfsmanagement" bij de pagina Marketing
+  const d = /"field_ct_diploma":\[([^\]]*)\]/.exec(html);
+  const opleiding = d ? [...d[1].matchAll(/"Title":"((?:[^"\\]|\\.)*)"/g)].map(m => JSON.parse('"' + m[1] + '"').trim()) : [];
+  return { naam: JSON.parse('"' + t[1] + '"').trim(), type: types.join(', '), opleiding: opleiding.join(', ') };
 }
 
 /**
@@ -214,6 +217,8 @@ async function main() {
   console.log(`data.json geschreven: ${out.opleidingen.length} opleidingen (${out.opleidingen.filter(o => o.lijst).length} in de keuzelijsten), ${out.vooropleidingen.length} vooropleidingen.`);
   if (zonderMail.length) console.log('Zonder SLC-mailadres: ' + zonderMail.join(', '));
   console.log(`Opleidingspagina's gelezen voor Analytics: ${web.ok} van ${web.totaal}.`);
+  const zonderOpleiding = out.opleidingen.filter(o => o.web && !o.web.opleiding).map(o => o.naam);
+  if (zonderOpleiding.length) console.log('Zonder gekoppelde opleiding op de website (study_area wordt de paginatitel): ' + zonderOpleiding.join('; '));
   const andereNaam = out.opleidingen.filter(o => o.web && o.web.naam !== o.naam).map(o => `${o.naam} -> ${o.web.naam}`);
   if (andereNaam.length) console.log('Titel op de website wijkt af van Airtable: ' + andereNaam.join('; '));
   // Namen in inhoud.json die niet (meer) overeenkomen met een opleiding in Airtable
