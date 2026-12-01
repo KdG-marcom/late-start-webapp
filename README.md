@@ -125,12 +125,13 @@ Regels die met `_` beginnen, zijn uitleg en doen niets.
 
 ## Google Analytics
 
-De webapp meet twee dingen, volgens het meetplan van KdG (tabblad GA4): elk event heet `click` en krijgt `click_type`,
+De webapp meet drie dingen, volgens het meetplan van KdG (tabblad GA4): elk event heet `click` en krijgt `click_type`,
 `user_story` (`Studiekiezer`) en `language` mee.
 
 | Wat | `click_type` | Extra parameters | Hoe vaak |
 |---|---|---|---|
 | De webapp is gebruikt | `late_start_webapp` | geen | Eén keer per paginabezoek, bij de eerste klik |
+| Een thema is gekozen | `late_start_theme` | `course_theme` | Eén keer per thema per paginabezoek |
 | Een opleiding is bekeken | `late_start_course` | `course_name`, `education_type`, `course_theme` | Eén keer per opleiding per paginabezoek |
 
 Een opleiding telt als bekeken wanneer iemand ze kiest in een lijst, of wanneer iemand in een blokje met een

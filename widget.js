@@ -365,9 +365,11 @@
   const GA_EDUCATION_TYPE = { "Professionele bachelor": "Bachelor", "Educatieve bachelor": "Educatieve bachelor", "Academische bachelor": "Academische bachelor", "Graduaat": "Graduate (HBO5)" };
   const oplParams = o => o ? { course_name: o.naam, education_type: GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, course_theme: state.thema || (o.themas || [])[0] } : {};
   // Twee metingen, elk zonder dubbel tellen binnen één paginabezoek:
-  // 1) de webapp is gebruikt (eerste klik), 2) welke opleiding iemand bekijkt (één keer per opleiding).
+  // 1) de webapp is gebruikt (eerste klik), 2) welk thema iemand kiest (één keer per thema),
+  // 3) welke opleiding iemand bekijkt (één keer per opleiding).
   let gebruikt = false; const geteld = {};
   function meldGebruik() { if (gebruikt) return; gebruikt = true; meld("late_start_webapp"); }
+  function meldThema(t) { if (!t || geteld["thema:" + t]) return; geteld["thema:" + t] = true; meld("late_start_theme", { course_theme: t }); }
   function meldOpleiding(o) { if (!o || geteld[o.id]) return; geteld[o.id] = true; meld("late_start_course", oplParams(o)); }
 
   app.addEventListener("click", e => {
@@ -381,6 +383,7 @@
     if (a === "back") return back();
     if (a === "restart") return restart();
     const i = b.dataset.i !== undefined ? Number(b.dataset.i) : undefined;
+    if (a === "chooseThema") meldThema(THEMA_NAMEN[i]);
     if (a === "chooseOpl") meldOpleiding(LIJST[i]);
     if (a === "chooseFromThema") meldOpleiding(THEMAS[state.thema][i]);
     acts[a](i);
