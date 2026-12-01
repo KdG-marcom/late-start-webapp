@@ -347,13 +347,16 @@
   }
 
   // ---------- Google Analytics ----------
-  // Eén event per paginabezoek, bij de eerste klik in de webapp. Werkt met gtag.js én met Google Tag Manager (dataLayer).
+  // Eén event per paginabezoek, bij de eerste klik in de webapp.
+  // Op kdg.be wordt GA4 geladen via Google Tag Manager. Een gtag-event komt daar alleen aan als het
+  // uitdrukkelijk naar de GA4-property gestuurd wordt (send_to); zonder send_to blijft het in de dataLayer hangen.
   const GA_EVENT = "late_start_webapp";
+  const GA_ID = "G-FC41D99GMS";
   let gemeld = false;
   function meldGebruik() {
     if (gemeld) return; gemeld = true;
     try {
-      if (typeof window.gtag === "function") window.gtag("event", GA_EVENT, { event_category: "webapp", event_label: "gebruikt" });
+      if (typeof window.gtag === "function") window.gtag("event", GA_EVENT, { event_category: "webapp", event_label: "gebruikt", send_to: GA_ID });
       else { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: GA_EVENT, event_category: "webapp", event_label: "gebruikt" }); }
     } catch (e) { /* Analytics mag de webapp nooit breken */ }
   }

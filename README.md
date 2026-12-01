@@ -123,6 +123,13 @@ laatste onderdeel staat geen komma. Zit er toch een fout in, dan:
 
 Regels die met `_` beginnen, zijn uitleg en doen niets.
 
+## Google Analytics
+
+Bij de eerste klik in de webapp stuurt `widget.js` één event `late_start_webapp` (één keer per paginabezoek)
+naar de GA4-property van kdg.be. Het event en de property staan bovenaan dat blok in `widget.js` (`GA_EVENT` en `GA_ID`).
+Op kdg.be wordt GA4 via Google Tag Manager geladen; daarom stuurt de webapp het event uitdrukkelijk naar de
+property (`send_to`). Zonder analytische cookies vertrekt er niets.
+
 ## Lokaal testen
 
 ```bash
