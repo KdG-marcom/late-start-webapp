@@ -346,9 +346,22 @@
     if (scroll && root.getBoundingClientRect().top < 0) root.scrollIntoView({ block: "start" });
   }
 
+  // ---------- Google Analytics ----------
+  // Eén event per paginabezoek, bij de eerste klik in de webapp. Werkt met gtag.js én met Google Tag Manager (dataLayer).
+  const GA_EVENT = "late_start_webapp";
+  let gemeld = false;
+  function meldGebruik() {
+    if (gemeld) return; gemeld = true;
+    try {
+      if (typeof window.gtag === "function") window.gtag("event", GA_EVENT, { event_category: "webapp", event_label: "gebruikt" });
+      else { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: GA_EVENT, event_category: "webapp", event_label: "gebruikt" }); }
+    } catch (e) { /* Analytics mag de webapp nooit breken */ }
+  }
+
   app.addEventListener("click", e => {
     const b = e.target.closest("[data-act]");
     if (!b || !app.contains(b)) return;
+    meldGebruik();
     const a = b.dataset.act;
     if (a === "back") return back();
     if (a === "restart") return restart();
