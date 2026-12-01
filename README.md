@@ -125,10 +125,27 @@ Regels die met `_` beginnen, zijn uitleg en doen niets.
 
 ## Google Analytics
 
-Bij de eerste klik in de webapp stuurt `widget.js` één event `late_start_webapp` (één keer per paginabezoek)
-naar de GA4-property van kdg.be. Het event en de property staan bovenaan dat blok in `widget.js` (`GA_EVENT` en `GA_ID`).
-Op kdg.be wordt GA4 via Google Tag Manager geladen; daarom stuurt de webapp het event uitdrukkelijk naar de
-property (`send_to`). Zonder analytische cookies vertrekt er niets.
+De webapp volgt het meetplan van KdG (tabblad GA4): elk event heet `click` en krijgt `click_type`, `user_story`
+(`Studiekiezer`) en `language` mee, en waar het kan `click_text`, `course_name`, `course_theme`, `education_type`
+en `starting_periods`.
+
+| Interactie | `click_type` | Extra parameters |
+|---|---|---|
+| Antwoord op "Weet je al wat je wilt studeren?" | `late_start_q1` | `click_text` (Ja / Nee) |
+| Antwoord op "Heb je hiervoor al … gestudeerd?" | `late_start_q2` | `click_text` |
+| Antwoord op "Wil je iets in dezelfde richting studeren?" | `late_start_q3` | `click_text` |
+| Thema gekozen | `late_start_theme` | `course_theme` |
+| "Ik weet het nog niet" / "Ik twijfel nog" | `late_start_dont_know` | `course_theme` als er al een thema gekozen was |
+| Opleiding gekozen | `late_start_course` | `course_name`, `education_type`, `course_theme` |
+| Vorige opleiding gekozen | `late_start_previous_course` | `click_text` (naam van de vorige opleiding) |
+| Startmoment gekozen | `late_start_start_moment` | `starting_periods` (februari / september), opleiding indien gekozen |
+| Klik op "Stuur een mail" of het mailadres | `late_start_mail` | opleiding |
+| Klik op een andere link of knop in het resultaat | `late_start_link` | `click_text`, opleiding indien van toepassing |
+
+"Vorige vraag" en "Opnieuw beginnen" worden niet gemeten. Het aantal gebruikers van de webapp = aantal `late_start_q1`.
+
+Op kdg.be wordt GA4 via Google Tag Manager geladen; daarom stuurt de webapp elk event uitdrukkelijk naar de
+property (`send_to`, zie `GA_ID` in `widget.js`). Zonder analytische cookies vertrekt er niets.
 
 ## Lokaal testen
 

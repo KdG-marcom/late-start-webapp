@@ -211,10 +211,10 @@
     <p class="telling" id="kdg-plek-telling">${esc(T("aantalMeer", { aantal: items.length }))}</p>${lijst(items, act, true)}</div>`;
   const sectie = (titel, desc, detail, knoppen, links, wit, extra) => `<section class="sectie${wit ? " wit" : ""}"><h3>${esc(titel)}</h3>${desc ? `<p class="desc">${desc}</p>` : ""}${detail ? `<p class="detail">${detail}</p>` : ""}
     ${knoppen ? `<div class="knoppen">${knoppen}</div>` : ""}${links ? `<ul class="links">${links.map(l => `<li>${l}</li>`).join("")}</ul>` : ""}${extra || ""}</section>`;
-  const kaart = (ico, titel, desc, detail, knoppen, punten) => `<div class="kaart"><div class="ico">${SVG_KOP}${ICONS[ico]}</svg></div><div>
+  const kaart = (ico, titel, desc, detail, knoppen, punten, opl) => `<div class="kaart"${opl ? ` data-opl="${esc(opl.id)}"` : ""}><div class="ico">${SVG_KOP}${ICONS[ico]}</svg></div><div>
     <h3>${titel}</h3>${desc ? `<p class="desc">${desc}</p>` : ""}${detail ? `<p class="detail">${detail}</p>` : ""}${punten ? `<ul class="punten">${punten.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
     ${knoppen ? `<div class="knoppen">${knoppen}</div>` : ""}</div></div>`;
-  const blok = (o, secties) => `<div class="opl-head blok"><h2>${esc(o.naam)} <span class="type">${label(o.type, "#fff")}</span></h2>${secties.join("")}</div>`;
+  const blok = (o, secties) => `<div class="opl-head blok" data-opl="${esc(o.id)}"><h2>${esc(o.naam)} <span class="type">${label(o.type, "#fff")}</span></h2>${secties.join("")}</div>`;
 
   // SLC'er: namen + één mailadres (gedeelde mailbox of persoonlijk adres)
   const mailto = o => "mailto:" + o.mail + "?subject=" + encodeURIComponent(T("mailOnderwerp", { opleiding: o.naam }));
@@ -288,7 +288,7 @@
       const sorted = alts.slice().sort((a, b) => startRang(a) - startRang(b) || a.naam.localeCompare(b.naam, "nl"));
       return `<div class="opl-head blok"><h2>${esc(T("altTitel"))}</h2><div class="badges">${tag(v.naam, "#fff")}</div>
         ${sectie(T("altSlcTitel"), "", "", "", [esc(T("altSlc1")), esc(T("altSlc2"))], true)}
-        <div class="kaarten inblok">${sorted.map(o => kaart("mail", esc(o.naam) + " " + typeTag(o), startKort(o), slcDetail(o), slcKnop(o) + paginaKnop(o))).join("")}</div>
+        <div class="kaarten inblok">${sorted.map(o => kaart("mail", esc(o.naam) + " " + typeTag(o), startKort(o), slcDetail(o), slcKnop(o) + paginaKnop(o), null, o)).join("")}</div>
         ${sectie(T("aanpak"), "", "", "", [vast("stappen"), vast("vrijstellingen"), vast("februari")])}</div>`; },
 
     resultB2: () => { const v = state.voor; const alts = alternatieven(v);
@@ -296,7 +296,7 @@
       return `<div class="opl-head blok"><h2>${esc(T("tijdTitel"))}</h2>
       ${sectie(T("tijdInfo"), "", "", vastKnop("infomomenten"), null, true)}
       <section class="sectie"><h3>${esc(T("altTitel"))}</h3><div class="badges">${tag(v.naam, "#fff")}</div>
-      <div class="kaarten inblok">${alts.map(o => kaart("fysiek", esc(o.naam) + " " + typeTag(o), "", "", paginaKnop(o))).join("")}</div></section>
+      <div class="kaarten inblok">${alts.map(o => kaart("fysiek", esc(o.naam) + " " + typeTag(o), "", "", paginaKnop(o), null, o)).join("")}</div></section>
       ${sectie(T("aanpak"), "", "", "", [vast("tips"), vast("volgLes"), vast("vrijstellingen")])}</div>`; },
 
     resultC: () => tipsBlok(T("keuzeTitel"), T("keuzeHandig"))
@@ -347,28 +347,54 @@
   }
 
   // ---------- Google Analytics ----------
-  // Eén event per paginabezoek, bij de eerste klik in de webapp.
-  // Op kdg.be wordt GA4 geladen via Google Tag Manager. Een gtag-event komt daar alleen aan als het
-  // uitdrukkelijk naar de GA4-property gestuurd wordt (send_to); zonder send_to blijft het in de dataLayer hangen.
-  const GA_EVENT = "late_start_webapp";
+  // Volgens het meetplan van KdG (tabblad GA4): elk event heet "click", met click_type, user_story en language,
+  // en waar het kan course_name, course_theme, education_type, starting_periods en click_text.
+  // Op kdg.be wordt GA4 geladen via Google Tag Manager; een gtag-event komt daar alleen aan met send_to.
   const GA_ID = "G-FC41D99GMS";
-  let gemeld = false;
-  function meldGebruik() {
-    if (gemeld) return; gemeld = true;
+  const GA_USER_STORY = "Studiekiezer";
+  function meld(clickType, extra) {
     try {
-      if (typeof window.gtag === "function") window.gtag("event", GA_EVENT, { event_category: "webapp", event_label: "gebruikt", send_to: GA_ID });
-      else { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: GA_EVENT, event_category: "webapp", event_label: "gebruikt" }); }
+      const p = Object.assign({ click_type: clickType, user_story: GA_USER_STORY, language: (document.documentElement.lang || "nl").slice(0, 2) }, extra || {});
+      Object.keys(p).forEach(k => { if (p[k] == null || p[k] === "") delete p[k]; else p[k] = String(p[k]).slice(0, 100); });
+      if (typeof window.gtag === "function") window.gtag("event", "click", Object.assign({ send_to: GA_ID, transport_type: "beacon" }, p));
+      else { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({ event: "late_start_webapp" }, p)); }
     } catch (e) { /* Analytics mag de webapp nooit breken */ }
   }
+  const oplParams = o => o ? { course_name: o.naam, education_type: o.soort || o.type, course_theme: state.thema || (o.themas || [])[0] } : {};
+  // Welke stap hoort bij welke knop
+  const GA_STAP = {
+    toPick: () => ["late_start_q1"], toQ2: () => ["late_start_q1"],
+    toQ3: () => ["late_start_q2"], toVoor: () => ["late_start_q3"],
+    toThema: () => [state.screen === "q2" ? "late_start_q2" : "late_start_q3"],
+    toC: () => ["late_start_dont_know", { course_theme: state.thema }],
+    chooseThema: i => ["late_start_theme", { course_theme: THEMA_NAMEN[i] }],
+    chooseFromThema: i => ["late_start_course", oplParams(THEMAS[state.thema][i])],
+    chooseOpl: i => ["late_start_course", oplParams(LIJST[i])],
+    chooseVoor: () => ["late_start_previous_course"],
+    startNuA: () => ["late_start_start_moment", Object.assign({ starting_periods: "februari" }, oplParams(state.opleiding))],
+    startSeptA: () => ["late_start_start_moment", Object.assign({ starting_periods: "september" }, oplParams(state.opleiding))],
+    startNuB: () => ["late_start_start_moment", { starting_periods: "februari" }],
+    startSeptB: () => ["late_start_start_moment", { starting_periods: "september" }]
+  };
+  const tekstVan = el => (el.querySelector(".opl-nm") || el).textContent.replace(/\s+/g, " ").trim();
 
   app.addEventListener("click", e => {
+    // Links en knoppen die de webapp verlaten: mail naar de SLC'er of een andere pagina
+    const l = e.target.closest("a[href]");
+    if (l && app.contains(l)) {
+      const k = l.closest("[data-opl]"); const o = k ? OPL[k.dataset.opl] : state.opleiding;
+      const isMail = /^mailto:/.test(l.getAttribute("href"));
+      meld(isMail ? "late_start_mail" : "late_start_link", Object.assign({ click_text: isMail ? T("slcKnop") : tekstVan(l) }, oplParams(o)));
+      return;
+    }
     const b = e.target.closest("[data-act]");
     if (!b || !app.contains(b)) return;
-    meldGebruik();
     const a = b.dataset.act;
     if (a === "back") return back();
     if (a === "restart") return restart();
-    acts[a](b.dataset.i !== undefined ? Number(b.dataset.i) : undefined);
+    const i = b.dataset.i !== undefined ? Number(b.dataset.i) : undefined;
+    if (GA_STAP[a]) { const s = GA_STAP[a](i); meld(s[0], Object.assign({ click_text: tekstVan(b) }, s[1] || {})); }
+    acts[a](i);
   });
 
   const haal = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
