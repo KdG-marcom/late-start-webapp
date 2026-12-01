@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:54:35.470Z",
+ "updated": "2026-12-01T09:20:40.138Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -23,7 +23,11 @@
     "Igor Van Loock"
    ],
    "mail": "afi.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Accountancy-Fiscaliteit",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recGyiDrahaZ8JSOg",
@@ -48,7 +52,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "AI & Data Engineer",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec126wKVHpGwSjlG",
@@ -73,7 +81,11 @@
     "Anne-Charlotte Peeters"
    ],
    "mail": "acs.scc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Applied Computer Science",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec3ho2bGcqpcyjS3",
@@ -97,7 +109,11 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Autotechnologie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec02MNWBVfzerROT",
@@ -118,7 +134,11 @@
    ],
    "slc": [],
    "mail": "",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Basisverpleegkunde",
+    "type": "Graduate (HBO5)"
+   }
   },
   {
    "id": "recIgCGs8TeF1cBp7",
@@ -141,7 +161,11 @@
    ],
    "slc": [],
    "mail": "",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Bedrijfsmanagement",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recEOINnfUxsJw2dg",
@@ -164,7 +188,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Beeldende Kunsten",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "recBA2ode0A2142P1",
@@ -188,7 +216,11 @@
     "Carl Oomens"
    ],
    "mail": "carl.oomens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Biochemie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recHEsf3oD2xyN5a0",
@@ -213,7 +245,11 @@
     "Carl Oomens"
    ],
    "mail": "carl.oomens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Biomedische Laboratoriumtechnologie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recEZ4FrTpV0mg5QC",
@@ -242,7 +278,11 @@
     "Leemans Ellen"
    ],
    "mail": "om.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Business & Languages",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "reczJFHeiT61MUXUx",
@@ -266,7 +306,11 @@
     "Carl Oomens"
    ],
    "mail": "carl.oomens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Chemie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec1vjnpb79XliuCu",
@@ -296,7 +340,11 @@
     "Leemans Ellen"
    ],
    "mail": "om.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Cross Media Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec1nW89sRa1sik1t",
@@ -321,7 +369,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Cybersecurity Specialist",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec6TkLCvF8lj4Mu6",
@@ -347,7 +399,11 @@
     "Katleen Van Calsteren"
    ],
    "mail": "slc.egso@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Educatief Graduaat Secundair Onderwijs",
+    "type": "Graduate (HBO5)"
+   }
   },
   {
    "id": "rec5lFp8BZleBR6N3",
@@ -376,7 +432,11 @@
     "Leemans Ellen"
    ],
    "mail": "om.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Event & Project Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recZOC0DbFA1QNVk4",
@@ -400,7 +460,11 @@
     "Carl Oomens"
    ],
    "mail": "carl.oomens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Farmaceutische en Biologische Laboratoriumtechnologie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec9CObonY4QxCSAi",
@@ -424,7 +488,11 @@
     "Josien Jacobs"
    ],
    "mail": "josien.jacobs@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Financiën en Verzekeringen",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec0cBw9Awp7Swp8z",
@@ -448,7 +516,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Fotografie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec6nXEmDwhF0g1IW",
@@ -476,7 +548,11 @@
     "Ann Sophie Liekens"
    ],
    "mail": "ibm.scc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Global Business",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recGVhdyVoBEj45db",
@@ -504,7 +580,11 @@
     "Ann Sophie Liekens"
    ],
    "mail": "ibm.scc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Global Supply Chain Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recEqa2c4DMvVMqzs",
@@ -527,7 +607,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Grafisch Ontwerp",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "recbfXI6mc1WawDUT",
@@ -561,7 +645,11 @@
     "Griet Van der Velden"
    ],
    "mail": "griet.vandervelden@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Human Resources Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recGtH6Ji8wH9eIW6",
@@ -595,7 +683,11 @@
     "Griet Van der Velden"
    ],
    "mail": "griet.vandervelden@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Human Resources Management - Verkort",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recZmdvrTJFlV8U4N",
@@ -620,7 +712,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Infrastructure Engineer",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recC8obFXaHRGYJ6I",
@@ -645,7 +741,11 @@
     "Igor Van Loock"
    ],
    "mail": "igor.vanloock@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Internationaal Ondernemen",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec5zZ682qZ5Yvceg",
@@ -673,7 +773,11 @@
     "Ann Sophie Liekens"
    ],
    "mail": "ibm.scc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "International Business Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recwNjC4C2a938Mx9",
@@ -701,7 +805,11 @@
     "Ann Sophie Liekens"
    ],
    "mail": "ibm.scc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "International Entrepreneurship",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recsT7ZNv34bqwxvN",
@@ -726,7 +834,11 @@
     "Liesje Tops"
    ],
    "mail": "liesje.tops@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Internet of Things",
+    "type": "Graduate (HBO5)"
+   }
   },
   {
    "id": "recFYOSRn9ShB0lsO",
@@ -749,7 +861,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Juweelontwerp en Edelsmeedkunst",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "reckwL0ao20weSR96",
@@ -774,7 +890,11 @@
     "Igor Van Loock"
    ],
    "mail": "igor.vanloock@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "KMO-Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recZqiDnegXT78PH3",
@@ -803,7 +923,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Kunst- en Cultuurbemiddeling",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recblqFA3JRAckhPT",
@@ -831,7 +955,11 @@
     "Kathleen Soufnanguel"
    ],
    "mail": "kathleen.soufnanguel@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Leraar Kleuteronderwijs",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "recxGeITSqNymKbif",
@@ -859,7 +987,11 @@
     "Belinda Wyckmans"
    ],
    "mail": "belinda.wyckmans@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Leraar Kleuteronderwijs - Verkort",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "recKnvBdvraSYh1Dd",
@@ -887,7 +1019,11 @@
     "Kathleen Soufnanguel"
    ],
    "mail": "kathleen.soufnanguel@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Leraar Kleuteronderwijs - voor Kinderbegeleiders (LIO-traject)",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "rec0BgN1ylZo01Td8",
@@ -915,7 +1051,11 @@
     "Belinda Wyckmans"
    ],
    "mail": "belinda.wyckmans@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Leraar Lager Onderwijs",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "recJBjIhsNVibzMwi",
@@ -939,7 +1079,11 @@
     "Belinda Wyckmans"
    ],
    "mail": "belinda.wyckmans@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Leraar Lager Onderwijs - Verkort",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "recImuqf5wD9d1imD",
@@ -963,7 +1107,11 @@
     "Siene Van Hoorick"
    ],
    "mail": "siene.vanhoorick@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Leraar Secundair Onderwijs",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "rec19CUhXagRqN1pQ",
@@ -987,7 +1135,11 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Leraar Secundair Onderwijs - Extra vak",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "recykThbbNNBizUGH",
@@ -1015,7 +1167,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Maatschappelijk Werk",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recirpV14wwT0PkaH",
@@ -1038,7 +1194,11 @@
     "Fauzia Elhajouti"
    ],
    "mail": "fauzia.elhajouti@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Maatschappelijk Werk",
+    "type": "Graduate (HBO5)"
+   }
   },
   {
    "id": "recmYo7wyOmi3q2Re",
@@ -1067,7 +1227,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Maatschappelijke Advisering",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recpcD964rdzuOPgm",
@@ -1092,7 +1256,11 @@
     "Céline De Schoesitter"
    ],
    "mail": "mar.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Marketing",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recT2920lKQ9BkTVO",
@@ -1117,7 +1285,11 @@
     "Sophie Verfaillie"
    ],
    "mail": "sophie.verfaillie@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Medische Beeldvorming en Radiotherapie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec0R85w2ufnj6IOf",
@@ -1142,7 +1314,11 @@
     "Carl Oomens"
    ],
    "mail": "carl.oomens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Medische Laboratoriumtechnologie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rectUxhpRuWDqGiMO",
@@ -1167,7 +1343,11 @@
     "Sophie Verfaillie"
    ],
    "mail": "sophie.verfaillie@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Multimedia & Creative Technologies (in English)",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec1JeEaj1p3sHmz8",
@@ -1192,7 +1372,11 @@
     "Liesje Tops"
    ],
    "mail": "liesje.tops@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Multimedia en Creatieve Technologie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recWKACPuoy4PiCU2",
@@ -1220,7 +1404,11 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Nursing",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec20YAygTT2QBTwJ",
@@ -1249,7 +1437,11 @@
     "Leemans Ellen"
    ],
    "mail": "om.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Organisatie en Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recpzcxhfkg6gkf5p",
@@ -1273,7 +1465,11 @@
     "Ingrid Van Peteghem"
    ],
    "mail": "ingrid.vanpeteghem@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Orthopedagogie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recLTGNi0oCMEAMJQ",
@@ -1296,7 +1492,11 @@
     "Sofie Demeuse"
    ],
    "mail": "sofie.demeuse@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Orthopedagogie - Verkort",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recijnUMoZRV5hvJC",
@@ -1325,7 +1525,11 @@
     "Debby Deruyter"
    ],
    "mail": "debby.deruyter@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Pedagogie van het Jonge Kind",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec12jAJQD8AuYz57",
@@ -1354,7 +1558,11 @@
     "Debby Deruyter"
    ],
    "mail": "debby.deruyter@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Pedagogie van het Jonge Kind - Verkort en voor Werkstudenten",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recP2wtaLRwaHo8Eh",
@@ -1379,7 +1587,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Physical AI Specialist",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recVBCB7HTWqw6jDF",
@@ -1403,7 +1615,11 @@
     "Carl Oomens"
    ],
    "mail": "carl.oomens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Procestechnologie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recTNnVICTJhbPbww",
@@ -1428,7 +1644,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Product Owner",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recWHgWp5bhxwOsUz",
@@ -1452,7 +1672,11 @@
     "Filip Aerts"
    ],
    "mail": "filip.aerts@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Rechtspraktijk",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recDVG6fzJP5ycftp",
@@ -1476,7 +1700,11 @@
     "Filip Aerts"
    ],
    "mail": "filip.aerts@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Rechtspraktijk - Verkort",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recpKemge6v1IX5Ru",
@@ -1504,7 +1732,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Sociaal Werk",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec2XsRz1USor8k0o",
@@ -1532,7 +1764,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Sociaal Werk - Verkort",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recw7M0bFBYisGOCV",
@@ -1560,7 +1796,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Sociaal Werk - voor Werkstudenten",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recC9f3xAZoK9EOSL",
@@ -1588,7 +1828,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Sociaal-Cultureel Werk",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec6JPMQNDPQMVYMP",
@@ -1617,7 +1861,11 @@
     "Mieke Wouters"
    ],
    "mail": "mieke.wouters@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Sociaal-Juridische Dienstverlening",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recRzav49h2398I0H",
@@ -1642,7 +1890,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Software Engineer",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recxyHo6xih7T32ms",
@@ -1665,7 +1917,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Studio Communicatie-Ontwerp",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "recQR8jOSNMUAsenB",
@@ -1688,7 +1944,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Studio Grafische Vormgeving",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "recLxUl5fvrGGBOUW",
@@ -1711,7 +1971,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Studio Illustratie",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "recgAO3vwPaZnkwAa",
@@ -1734,7 +1998,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Studio Sieraad",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "reci9SR1fwWmbNu4z",
@@ -1757,7 +2025,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Studio Vrije Kunst",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "recZbKaTB5iVmHmGr",
@@ -1782,7 +2054,11 @@
     "Jesse Mortelmans"
    ],
    "mail": "jesse.mortelmans@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Supply Chain Management",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec0uqqxjbxtCv0Jn",
@@ -1807,7 +2083,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Toegepaste Informatica",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "rec5X8VbEyOGjz5U4",
@@ -1832,7 +2112,11 @@
     "Aurelie Van Reeth"
    ],
    "mail": "tiflex.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Toegepaste Informatica - voor Werkstudenten",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recIjctpDVPPXjOZo",
@@ -1856,7 +2140,11 @@
     "Ingrid Van Peteghem"
    ],
    "mail": "ingrid.vanpeteghem@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Toegepaste Jeugdcriminologie",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recA6oEMkE6uzZ5hz",
@@ -1881,7 +2169,11 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
+    "type": "Educatieve bachelor"
+   }
   },
   {
    "id": "recqu0nqqO5WbLbdy",
@@ -1909,7 +2201,11 @@
     "Stijn Van Doninck"
    ],
    "mail": "stijn.vandoninck@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recdKl40cbdSFi0s7",
@@ -1937,7 +2233,11 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - Brugprogramma",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recSbD44c32P9Kfls",
@@ -1965,7 +2265,11 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - Verkort",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recSGLPS94B2BXAMT",
@@ -1993,7 +2297,11 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Projectstudenten",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recm9h3m3A5fP2LW8",
@@ -2021,7 +2329,11 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Werkstudenten",
+    "type": "Bachelor"
+   }
   },
   {
    "id": "recl4RtRhC3QBZmTg",
@@ -2044,7 +2356,11 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Voertuigtechnieken",
+    "type": "Graduate (HBO5)"
+   }
   },
   {
    "id": "recLtyRTKlo6T1894",
@@ -2067,7 +2383,11 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Vrije Kunsten",
+    "type": "Academische bachelor"
+   }
   },
   {
    "id": "recXY72kvcmkDBP1g",
@@ -2095,7 +2415,11 @@
     "Laura Claes"
    ],
    "mail": "laura.claes@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Vroedkunde",
+    "type": "Bachelor"
+   }
   }
  ],
  "vooropleidingen": [
