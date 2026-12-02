@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:44:11.103Z",
+ "updated": "2026-12-02T04:16:16.463Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -227,7 +227,7 @@
    "web": {
     "naam": "Biochemie",
     "type": "Bachelor",
-    "opleiding": "Chemie (bachelor)"
+    "opleiding": ""
    }
   },
   {
@@ -508,7 +508,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -570,7 +570,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -923,7 +923,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1365,6 +1365,36 @@
    }
   },
   {
+   "id": "rec2gbPDxkb1JdPx1",
+   "naam": "Multimedia & Creative Technologies",
+   "soort": "Professionele bachelor",
+   "type": "Bachelor",
+   "url": "https://www.kdg.be/en/bachelor-multimedia-creative-technologies",
+   "themas": [
+    "Informatica",
+    "Kunst, media & creatie"
+   ],
+   "start": [
+    "september"
+   ],
+   "late": [
+    {
+     "maand": "februari",
+     "verlies": true
+    }
+   ],
+   "slc": [
+    "Sophie Verfaillie"
+   ],
+   "mail": "sophie.verfaillie@kdg.be",
+   "lijst": false,
+   "web": {
+    "naam": "Multimedia & Creative Technologies",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
+  },
+  {
    "id": "rectUxhpRuWDqGiMO",
    "naam": "Multimedia & Creative Technologies (in English)",
    "soort": "Professionele bachelor",
@@ -1517,7 +1547,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -2535,7 +2565,9 @@
    "kdg": [
     "rec0cBw9Awp7Swp8z",
     "rec1JeEaj1p3sHmz8",
-    "recImuqf5wD9d1imD"
+    "rec1vjnpb79XliuCu",
+    "recQR8jOSNMUAsenB",
+    "recEOINnfUxsJw2dg"
    ]
   },
   {
@@ -2637,7 +2669,8 @@
     "recpcD964rdzuOPgm",
     "rec1vjnpb79XliuCu",
     "rec5lFp8BZleBR6N3",
-    "recEZ4FrTpV0mg5QC"
+    "recEZ4FrTpV0mg5QC",
+    "recC8obFXaHRGYJ6I"
    ]
   },
   {
@@ -2681,13 +2714,18 @@
    "naam": "Bachelor in de digital arts en entertainment",
    "soort": "Professionele bachelor",
    "kdg": [
-    "rec1JeEaj1p3sHmz8"
+    "rec1JeEaj1p3sHmz8",
+    "rec0uqqxjbxtCv0Jn",
+    "rec126wKVHpGwSjlG",
+    "recsT7ZNv34bqwxvN"
    ]
   },
   {
    "naam": "Bachelor in de drone applications",
    "soort": "Professionele bachelor",
-   "kdg": []
+   "kdg": [
+    "rec2gbPDxkb1JdPx1"
+   ]
   },
   {
    "naam": "Bachelor in de ecotechnologie",
@@ -2759,9 +2797,7 @@
     "recpKemge6v1IX5Ru",
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
-    "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2",
-    "rec0BgN1ylZo01Td8"
+    "recirpV14wwT0PkaH"
    ]
   },
   {
@@ -2793,7 +2829,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recIjctpDVPPXjOZo",
-    "recWHgWp5bhxwOsUz"
+    "recWHgWp5bhxwOsUz",
+    "recpKemge6v1IX5Ru"
    ]
   },
   {
@@ -2811,7 +2848,8 @@
     "recImuqf5wD9d1imD",
     "recZqiDnegXT78PH3",
     "rec1vjnpb79XliuCu",
-    "rec5lFp8BZleBR6N3"
+    "rec5lFp8BZleBR6N3",
+    "recC8obFXaHRGYJ6I"
    ]
   },
   {
@@ -2826,7 +2864,8 @@
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
     "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2"
+    "recWKACPuoy4PiCU2",
+    "recT2920lKQ9BkTVO"
    ]
   },
   {
@@ -2894,24 +2933,24 @@
   {
    "naam": "Bachelor in de ontwerp- en productietechnologie",
    "soort": "Professionele bachelor",
-   "kdg": []
+   "kdg": [
+    "rec2gbPDxkb1JdPx1"
+   ]
   },
   {
    "naam": "Bachelor in de oogzorg",
    "soort": "Professionele bachelor",
-   "kdg": []
+   "kdg": [
+    "recqu0nqqO5WbLbdy",
+    "recWKACPuoy4PiCU2"
+   ]
   },
   {
    "naam": "Bachelor in de orthopedagogie",
    "soort": "Professionele bachelor",
    "kdg": [
     "recpzcxhfkg6gkf5p",
-    "recIjctpDVPPXjOZo",
-    "recpKemge6v1IX5Ru",
-    "recijnUMoZRV5hvJC",
-    "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2",
-    "rec0BgN1ylZo01Td8"
+    "recIjctpDVPPXjOZo"
    ]
   },
   {
@@ -2932,7 +2971,10 @@
   {
    "naam": "Bachelor in de orthopedie",
    "soort": "Professionele bachelor",
-   "kdg": []
+   "kdg": [
+    "recWKACPuoy4PiCU2",
+    "recqu0nqqO5WbLbdy"
+   ]
   },
   {
    "naam": "Bachelor in de pedagogie van het jonge kind",
@@ -2940,14 +2982,17 @@
    "kdg": [
     "recijnUMoZRV5hvJC",
     "recblqFA3JRAckhPT",
-    "recpzcxhfkg6gkf5p",
-    "rec0BgN1ylZo01Td8"
+    "rec0BgN1ylZo01Td8",
+    "recykThbbNNBizUGH"
    ]
   },
   {
    "naam": "Bachelor in de podologie",
    "soort": "Professionele bachelor",
-   "kdg": []
+   "kdg": [
+    "recqu0nqqO5WbLbdy",
+    "recWKACPuoy4PiCU2"
+   ]
   },
   {
    "naam": "Bachelor in de pop- en rockmuziek",
@@ -2968,9 +3013,8 @@
    "kdg": [
     "recpKemge6v1IX5Ru",
     "recpzcxhfkg6gkf5p",
-    "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2",
-    "recijnUMoZRV5hvJC"
+    "recijnUMoZRV5hvJC",
+    "recirpV14wwT0PkaH"
    ]
   },
   {
@@ -2998,7 +3042,6 @@
    "kdg": [
     "rec0uqqxjbxtCv0Jn",
     "rec126wKVHpGwSjlG",
-    "rec1JeEaj1p3sHmz8",
     "recsT7ZNv34bqwxvN"
    ]
   },
@@ -3049,14 +3092,15 @@
     "recijnUMoZRV5hvJC",
     "recqu0nqqO5WbLbdy",
     "recWKACPuoy4PiCU2",
-    "rec0BgN1ylZo01Td8"
+    "recIjctpDVPPXjOZo"
    ]
   },
   {
    "naam": "Bachelor in de toegepaste psychologie – afstudeerrichting arbeids- en organisatiepsychologie",
    "soort": "Professionele bachelor",
    "kdg": [
-    "recbfXI6mc1WawDUT"
+    "recbfXI6mc1WawDUT",
+    "recpKemge6v1IX5Ru"
    ]
   },
   {
@@ -3072,7 +3116,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recpzcxhfkg6gkf5p",
-    "recijnUMoZRV5hvJC"
+    "recijnUMoZRV5hvJC",
+    "recpKemge6v1IX5Ru"
    ]
   },
   {
@@ -3082,17 +3127,14 @@
     "recqu0nqqO5WbLbdy",
     "recWKACPuoy4PiCU2",
     "recXY72kvcmkDBP1g",
-    "recT2920lKQ9BkTVO",
-    "rec0BgN1ylZo01Td8"
+    "recT2920lKQ9BkTVO"
    ]
   },
   {
    "naam": "Bachelor in de voedings- en dieetkunde",
    "soort": "Professionele bachelor",
    "kdg": [
-    "recqu0nqqO5WbLbdy",
-    "recHEsf3oD2xyN5a0",
-    "recWKACPuoy4PiCU2"
+    "recHEsf3oD2xyN5a0"
    ]
   },
   {
@@ -3101,8 +3143,7 @@
    "kdg": [
     "recXY72kvcmkDBP1g",
     "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2",
-    "rec0BgN1ylZo01Td8"
+    "recWKACPuoy4PiCU2"
    ]
   },
   {
@@ -3198,7 +3239,9 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "rec5lFp8BZleBR6N3",
-    "recZqiDnegXT78PH3"
+    "recZqiDnegXT78PH3",
+    "recC9f3xAZoK9EOSL",
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3213,7 +3256,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recpcD964rdzuOPgm",
-    "reckwL0ao20weSR96"
+    "reckwL0ao20weSR96",
+    "recZbKaTB5iVmHmGr"
    ]
   },
   {
@@ -3249,7 +3293,9 @@
   {
    "naam": "Bachelor in het industrieel productontwerpen",
    "soort": "Professionele bachelor",
-   "kdg": []
+   "kdg": [
+    "rec2gbPDxkb1JdPx1"
+   ]
   },
   {
    "naam": "Bachelor in het informatiemanagement en de multimedia",
@@ -3264,7 +3310,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recpcD964rdzuOPgm",
-    "reckwL0ao20weSR96"
+    "reckwL0ao20weSR96",
+    "recZbKaTB5iVmHmGr"
    ]
   },
   {
@@ -3277,9 +3324,7 @@
     "recZqiDnegXT78PH3",
     "recmYo7wyOmi3q2Re",
     "rec6JPMQNDPQMVYMP",
-    "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2",
-    "rec0BgN1ylZo01Td8"
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
@@ -3300,7 +3345,6 @@
    "naam": "Bachelor in het sociaal werk – afstudeerrichting maatschappelijke advisering",
    "soort": "Professionele bachelor",
    "kdg": [
-    "recmYo7wyOmi3q2Re",
     "rec6JPMQNDPQMVYMP"
    ]
   },
@@ -3414,7 +3458,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recEqa2c4DMvVMqzs",
-    "rec1JeEaj1p3sHmz8"
+    "rec1JeEaj1p3sHmz8",
+    "rec0cBw9Awp7Swp8z"
    ]
   },
   {
@@ -3518,8 +3563,8 @@
    "naam": "Bachelor of Arts in de musicologie",
    "soort": "Academische bachelor",
    "kdg": [
-    "recZqiDnegXT78PH3",
-    "rec5lFp8BZleBR6N3"
+    "rec5lFp8BZleBR6N3",
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3527,7 +3572,8 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recZqiDnegXT78PH3",
-    "rec5lFp8BZleBR6N3"
+    "rec5lFp8BZleBR6N3",
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3553,8 +3599,7 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recEZ4FrTpV0mg5QC",
-    "recImuqf5wD9d1imD",
-    "recZqiDnegXT78PH3"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3562,8 +3607,7 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recEZ4FrTpV0mg5QC",
-    "recImuqf5wD9d1imD",
-    "recZqiDnegXT78PH3"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3571,8 +3615,7 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recEZ4FrTpV0mg5QC",
-    "recImuqf5wD9d1imD",
-    "recZqiDnegXT78PH3"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3615,8 +3658,7 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recEZ4FrTpV0mg5QC",
-    "recImuqf5wD9d1imD",
-    "recZqiDnegXT78PH3"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3624,8 +3666,7 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recEZ4FrTpV0mg5QC",
-    "recImuqf5wD9d1imD",
-    "recZqiDnegXT78PH3"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3633,8 +3674,7 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recEZ4FrTpV0mg5QC",
-    "recImuqf5wD9d1imD",
-    "recZqiDnegXT78PH3"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3659,7 +3699,6 @@
    "kdg": [
     "recWHgWp5bhxwOsUz",
     "recmYo7wyOmi3q2Re",
-    "recZqiDnegXT78PH3",
     "recbfXI6mc1WawDUT"
    ]
   },
@@ -3733,8 +3772,7 @@
     "recZqiDnegXT78PH3",
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
-    "recbfXI6mc1WawDUT",
-    "rec0BgN1ylZo01Td8"
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
@@ -3802,7 +3840,8 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "reczJFHeiT61MUXUx",
+    "recHEsf3oD2xyN5a0"
    ]
   },
   {
@@ -3811,10 +3850,6 @@
    "kdg": [
     "recHEsf3oD2xyN5a0",
     "recBA2ode0A2142P1",
-    "recqu0nqqO5WbLbdy",
-    "recXY72kvcmkDBP1g",
-    "recWKACPuoy4PiCU2",
-    "recT2920lKQ9BkTVO",
     "recImuqf5wD9d1imD",
     "reczJFHeiT61MUXUx"
    ]
@@ -3844,9 +3879,9 @@
     "rec1JeEaj1p3sHmz8",
     "recEZ4FrTpV0mg5QC",
     "recImuqf5wD9d1imD",
-    "recZqiDnegXT78PH3",
     "rec1vjnpb79XliuCu",
-    "rec5lFp8BZleBR6N3"
+    "rec5lFp8BZleBR6N3",
+    "recC9f3xAZoK9EOSL"
    ]
   },
   {
@@ -3915,27 +3950,21 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recHEsf3oD2xyN5a0",
-    "recBA2ode0A2142P1",
-    "recqu0nqqO5WbLbdy",
-    "recXY72kvcmkDBP1g",
-    "recWKACPuoy4PiCU2",
-    "recT2920lKQ9BkTVO"
+    "recBA2ode0A2142P1"
    ]
   },
   {
    "naam": "Bachelor of Science in de fysica",
    "soort": "Academische bachelor",
    "kdg": [
-    "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
    "naam": "Bachelor of Science in de fysica en de sterrenkunde",
    "soort": "Academische bachelor",
    "kdg": [
-    "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -3953,32 +3982,28 @@
    "naam": "Bachelor of Science in de geografie",
    "soort": "Academische bachelor",
    "kdg": [
-    "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
    "naam": "Bachelor of Science in de geografie en de geomatica",
    "soort": "Academische bachelor",
    "kdg": [
-    "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
    "naam": "Bachelor of Science in de geologie",
    "soort": "Academische bachelor",
    "kdg": [
-    "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
    "naam": "Bachelor of Science in de geowetenschappen",
    "soort": "Academische bachelor",
    "kdg": [
-    "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -4079,8 +4104,7 @@
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
     "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2",
-    "rec0BgN1ylZo01Td8"
+    "recWKACPuoy4PiCU2"
    ]
   },
   {
@@ -4120,15 +4144,14 @@
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
     "recbfXI6mc1WawDUT",
-    "rec0BgN1ylZo01Td8"
+    "rec0BgN1ylZo01Td8",
+    "recImuqf5wD9d1imD"
    ]
   },
   {
    "naam": "Bachelor of Science in de politieke wetenschappen",
    "soort": "Academische bachelor",
    "kdg": [
-    "recC9f3xAZoK9EOSL",
-    "recZqiDnegXT78PH3",
     "recWHgWp5bhxwOsUz",
     "recmYo7wyOmi3q2Re"
    ]
@@ -4137,30 +4160,28 @@
    "naam": "Bachelor of Science in de politieke wetenschappen en de sociologie",
    "soort": "Academische bachelor",
    "kdg": [
-    "recC9f3xAZoK9EOSL",
     "recpzcxhfkg6gkf5p",
-    "recZqiDnegXT78PH3",
-    "recijnUMoZRV5hvJC"
+    "recijnUMoZRV5hvJC",
+    "recpKemge6v1IX5Ru"
    ]
   },
   {
    "naam": "Bachelor of Science in de productontwikkeling",
    "soort": "Academische bachelor",
-   "kdg": []
+   "kdg": [
+    "rec2gbPDxkb1JdPx1",
+    "recEqa2c4DMvVMqzs"
+   ]
   },
   {
    "naam": "Bachelor of Science in de psychologie",
    "soort": "Academische bachelor",
    "kdg": [
-    "recykThbbNNBizUGH",
-    "recmYo7wyOmi3q2Re",
-    "recZqiDnegXT78PH3",
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
     "recbfXI6mc1WawDUT",
-    "recqu0nqqO5WbLbdy",
-    "recWKACPuoy4PiCU2",
-    "rec0BgN1ylZo01Td8"
+    "recpKemge6v1IX5Ru",
+    "recirpV14wwT0PkaH"
    ]
   },
   {
@@ -4168,7 +4189,6 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recImuqf5wD9d1imD",
-    "recpzcxhfkg6gkf5p",
     "recqu0nqqO5WbLbdy",
     "recWKACPuoy4PiCU2",
     "recXY72kvcmkDBP1g"
@@ -4200,25 +4220,24 @@
    "naam": "Bachelor of Science in de sociale wetenschappen",
    "soort": "Academische bachelor",
    "kdg": [
-    "recC9f3xAZoK9EOSL",
     "recqu0nqqO5WbLbdy",
     "recWKACPuoy4PiCU2",
     "recpzcxhfkg6gkf5p",
-    "recZqiDnegXT78PH3",
     "recijnUMoZRV5hvJC",
-    "rec0BgN1ylZo01Td8"
+    "recpKemge6v1IX5Ru",
+    "recirpV14wwT0PkaH"
    ]
   },
   {
    "naam": "Bachelor of Science in de sociologie",
    "soort": "Academische bachelor",
    "kdg": [
-    "recC9f3xAZoK9EOSL",
     "recqu0nqqO5WbLbdy",
     "recWKACPuoy4PiCU2",
     "recpzcxhfkg6gkf5p",
-    "recZqiDnegXT78PH3",
-    "recijnUMoZRV5hvJC"
+    "recijnUMoZRV5hvJC",
+    "recWHgWp5bhxwOsUz",
+    "recpKemge6v1IX5Ru"
    ]
   },
   {
@@ -4268,8 +4287,7 @@
    "naam": "Bachelor of Science in de wiskunde",
    "soort": "Academische bachelor",
    "kdg": [
-    "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "recImuqf5wD9d1imD"
    ]
   },
   {
@@ -4277,7 +4295,7 @@
    "soort": "Academische bachelor",
    "kdg": [
     "recImuqf5wD9d1imD",
-    "reczJFHeiT61MUXUx"
+    "rec0uqqxjbxtCv0Jn"
    ]
   },
   {
@@ -4380,13 +4398,17 @@
   {
    "naam": "Graduaat in de HVAC-systemen",
    "soort": "Graduaat",
-   "kdg": []
+   "kdg": [
+    "recsT7ZNv34bqwxvN",
+    "rec3ho2bGcqpcyjS3"
+   ]
   },
   {
    "naam": "Graduaat in de juridisch-administratieve ondersteuning",
    "soort": "Graduaat",
    "kdg": [
-    "recWHgWp5bhxwOsUz"
+    "recWHgWp5bhxwOsUz",
+    "rec6JPMQNDPQMVYMP"
    ]
   },
   {
@@ -4411,7 +4433,8 @@
    "kdg": [
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
-    "rec0BgN1ylZo01Td8"
+    "rec0BgN1ylZo01Td8",
+    "recirpV14wwT0PkaH"
    ]
   },
   {
@@ -4474,7 +4497,9 @@
   {
    "naam": "Graduaat in het informatiebeheer",
    "soort": "Graduaat",
-   "kdg": []
+   "kdg": [
+    "rec20YAygTT2QBTwJ"
+   ]
   },
   {
    "naam": "Graduaat in het Internet of Things",
@@ -4498,10 +4523,7 @@
     "recykThbbNNBizUGH",
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
-    "rec6JPMQNDPQMVYMP",
-    "recZqiDnegXT78PH3",
-    "recC9f3xAZoK9EOSL",
-    "rec0BgN1ylZo01Td8"
+    "recpKemge6v1IX5Ru"
    ]
   },
   {
@@ -4516,7 +4538,8 @@
    "soort": "Graduaat",
    "kdg": [
     "rec0uqqxjbxtCv0Jn",
-    "recsT7ZNv34bqwxvN"
+    "recsT7ZNv34bqwxvN",
+    "rec126wKVHpGwSjlG"
    ]
   },
   {
@@ -4524,7 +4547,8 @@
    "soort": "Graduaat",
    "kdg": [
     "recpcD964rdzuOPgm",
-    "reckwL0ao20weSR96"
+    "reckwL0ao20weSR96",
+    "recZbKaTB5iVmHmGr"
    ]
   },
   {
