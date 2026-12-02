@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:16:16.463Z",
+ "updated": "2026-12-02T09:30:21.605Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -227,7 +227,7 @@
    "web": {
     "naam": "Biochemie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Chemie (bachelor)"
    }
   },
   {
@@ -450,7 +450,7 @@
    "web": {
     "naam": "Event & Project Management",
     "type": "Bachelor",
-    "opleiding": "Organisatie en Management"
+    "opleiding": ""
    }
   },
   {
@@ -835,7 +835,7 @@
    "web": {
     "naam": "International Entrepreneurship",
     "type": "Bachelor",
-    "opleiding": "International Business Management"
+    "opleiding": ""
    }
   },
   {
