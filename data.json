@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:30:21.605Z",
+ "updated": "2026-12-03T11:56:40.706Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -393,7 +393,7 @@
    "naam": "Educatief Graduaat Secundair Onderwijs",
    "soort": "Graduaat",
    "type": "Graduaat",
-   "url": "https://www.kdg.be/educatief-graduaat-leraar-secundair-onderwijs",
+   "url": "https://www.kdg.be/opleidingen/graduaat/educatief-graduaat-secundair-onderwijs",
    "themas": [
     "Onderwijs"
    ],
@@ -450,7 +450,7 @@
    "web": {
     "naam": "Event & Project Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -835,7 +835,7 @@
    "web": {
     "naam": "International Entrepreneurship",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -843,7 +843,7 @@
    "naam": "Internet of Things",
    "soort": "Graduaat",
    "type": "Graduaat",
-   "url": "https://www.kdg.be/internet-of-things",
+   "url": "https://www.kdg.be/opleidingen/graduaat/internet-of-things",
    "themas": [
     "Informatica"
    ],
@@ -1217,7 +1217,7 @@
    "naam": "Maatschappelijk Werk",
    "soort": "Graduaat",
    "type": "Graduaat",
-   "url": "https://www.kdg.be/maatschappelijk-werk-graduaat",
+   "url": "https://www.kdg.be/opleidingen/graduaat/maatschappelijk-werk",
    "themas": [
     "Mens, gedrag & maatschappij"
    ],
@@ -1301,7 +1301,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1761,7 +1761,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -2448,7 +2448,7 @@
    "naam": "Voertuigtechnieken",
    "soort": "Graduaat",
    "type": "Graduaat",
-   "url": "https://www.kdg.be/voertuigtechnieken",
+   "url": "https://www.kdg.be/opleidingen/graduaat/voertuigtechnieken",
    "themas": [
     "Wetenschappen & technologie"
    ],
@@ -2464,12 +2464,7 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Voertuigtechnieken",
-    "type": "Graduate (HBO5)",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recLtyRTKlo6T1894",
@@ -2492,12 +2487,7 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Vrije Kunsten",
-    "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
-   }
+   "lijst": true
   },
   {
    "id": "recXY72kvcmkDBP1g",
@@ -2950,7 +2940,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recpzcxhfkg6gkf5p",
-    "recIjctpDVPPXjOZo"
+    "recIjctpDVPPXjOZo",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
@@ -2958,14 +2949,16 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recpzcxhfkg6gkf5p",
-    "recIjctpDVPPXjOZo"
+    "recIjctpDVPPXjOZo",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
    "naam": "Bachelor in de orthopedagogie – afstudeerrichting toegepaste jeugdcriminologie",
    "soort": "Professionele bachelor",
    "kdg": [
-    "recIjctpDVPPXjOZo"
+    "recIjctpDVPPXjOZo",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
@@ -3175,7 +3168,8 @@
     "recpcD964rdzuOPgm",
     "recWHgWp5bhxwOsUz",
     "recZbKaTB5iVmHmGr",
-    "recC8obFXaHRGYJ6I"
+    "recC8obFXaHRGYJ6I",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
@@ -3204,14 +3198,16 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recC8obFXaHRGYJ6I",
-    "rec5zZ682qZ5Yvceg"
+    "rec5zZ682qZ5Yvceg",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
    "naam": "Bachelor in het bedrijfsmanagement – afstudeerrichting KMO-management",
    "soort": "Professionele bachelor",
    "kdg": [
-    "reckwL0ao20weSR96"
+    "reckwL0ao20weSR96",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
@@ -3407,35 +3403,40 @@
     "rec20YAygTT2QBTwJ",
     "recEZ4FrTpV0mg5QC",
     "rec1vjnpb79XliuCu",
-    "rec5lFp8BZleBR6N3"
+    "rec5lFp8BZleBR6N3",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
    "naam": "Bachelor in organisatie & management – afstudeerrichting Business & Languages",
    "soort": "Professionele bachelor",
    "kdg": [
-    "recEZ4FrTpV0mg5QC"
+    "recEZ4FrTpV0mg5QC",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
    "naam": "Bachelor in organisatie & management – afstudeerrichting Business Translation & Interpreting",
    "soort": "Professionele bachelor",
    "kdg": [
-    "recEZ4FrTpV0mg5QC"
+    "recEZ4FrTpV0mg5QC",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
    "naam": "Bachelor in organisatie & management – afstudeerrichting Event & Project Management",
    "soort": "Professionele bachelor",
    "kdg": [
-    "rec5lFp8BZleBR6N3"
+    "rec5lFp8BZleBR6N3",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
    "naam": "Bachelor in organisatie & management – afstudeerrichting Health Care Management",
    "soort": "Professionele bachelor",
    "kdg": [
-    "rec20YAygTT2QBTwJ"
+    "rec20YAygTT2QBTwJ",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
@@ -3443,7 +3444,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recEZ4FrTpV0mg5QC",
-    "rec20YAygTT2QBTwJ"
+    "rec20YAygTT2QBTwJ",
+    "recbfXI6mc1WawDUT"
    ]
   },
   {
