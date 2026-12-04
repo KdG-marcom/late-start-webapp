@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:56:40.706Z",
+ "updated": "2026-12-04T07:50:16.389Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -603,7 +603,7 @@
    "web": {
     "naam": "Global Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": "International Business Management"
+    "opleiding": ""
    }
   },
   {
@@ -1761,7 +1761,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
