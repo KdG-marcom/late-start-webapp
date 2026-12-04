@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:50:16.389Z",
+ "updated": "2026-12-04T16:27:53.365Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -603,7 +603,7 @@
    "web": {
     "naam": "Global Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -1301,7 +1301,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -2436,12 +2436,7 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Verpleegkunde - voor Werkstudenten",
-    "type": "Bachelor",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recl4RtRhC3QBZmTg",
@@ -2464,7 +2459,12 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Voertuigtechnieken",
+    "type": "Graduate (HBO5)",
+    "opleiding": ""
+   }
   },
   {
    "id": "recLtyRTKlo6T1894",
