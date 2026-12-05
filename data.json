@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:50:59.993Z",
+ "updated": "2026-12-05T21:35:59.974Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -320,7 +320,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Chemie (bachelor)"
    }
   },
   {
@@ -957,7 +957,7 @@
    "web": {
     "naam": "Kunst- en Cultuurbemiddeling",
     "type": "Bachelor",
-    "opleiding": "Sociaal Werk"
+    "opleiding": ""
    }
   },
   {
@@ -1547,7 +1547,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -2436,7 +2436,12 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Werkstudenten",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recl4RtRhC3QBZmTg",
