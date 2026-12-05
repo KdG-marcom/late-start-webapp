@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:27:53.365Z",
+ "updated": "2026-12-05T04:36:43.139Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -2436,7 +2436,12 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Werkstudenten",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recl4RtRhC3QBZmTg",
@@ -2459,12 +2464,7 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Voertuigtechnieken",
-    "type": "Graduate (HBO5)",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recLtyRTKlo6T1894",
