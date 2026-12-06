@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:57:28.930Z",
+ "updated": "2026-12-06T19:14:22.878Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -291,7 +291,7 @@
    "web": {
     "naam": "Business & Languages",
     "type": "Bachelor",
-    "opleiding": "Organisatie en Management"
+    "opleiding": ""
    }
   },
   {
@@ -355,7 +355,7 @@
    "web": {
     "naam": "Cross Media Management",
     "type": "Bachelor",
-    "opleiding": "Organisatie en Management"
+    "opleiding": ""
    }
   },
   {
@@ -2459,12 +2459,7 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Voertuigtechnieken",
-    "type": "Graduate (HBO5)",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recLtyRTKlo6T1894",
@@ -2487,7 +2482,12 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Vrije Kunsten",
+    "type": "Academische bachelor",
+    "opleiding": "Beeldende Kunsten"
+   }
   },
   {
    "id": "recXY72kvcmkDBP1g",
