@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:48:08.005Z",
+ "updated": "2026-12-06T10:57:28.930Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -2459,7 +2459,12 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Voertuigtechnieken",
+    "type": "Graduate (HBO5)",
+    "opleiding": ""
+   }
   },
   {
    "id": "recLtyRTKlo6T1894",
@@ -2482,12 +2487,7 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Vrije Kunsten",
-    "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
-   }
+   "lijst": true
   },
   {
    "id": "recXY72kvcmkDBP1g",
