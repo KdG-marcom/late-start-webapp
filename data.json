@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:14:22.878Z",
+ "updated": "2026-12-07T01:23:44.059Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -291,7 +291,7 @@
    "web": {
     "naam": "Business & Languages",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -355,7 +355,7 @@
    "web": {
     "naam": "Cross Media Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -2436,7 +2436,12 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Werkstudenten",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recl4RtRhC3QBZmTg",
@@ -2482,12 +2487,7 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Vrije Kunsten",
-    "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
-   }
+   "lijst": true
   },
   {
    "id": "recXY72kvcmkDBP1g",
