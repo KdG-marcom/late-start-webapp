@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:12:33.835Z",
+ "updated": "2026-12-07T23:56:26.511Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -769,7 +769,7 @@
    "web": {
     "naam": "Internationaal Ondernemen",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1361,7 +1361,7 @@
    "web": {
     "naam": "Medische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Biomedische Laboratoriumtechnologie"
    }
   },
   {
@@ -1761,7 +1761,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
