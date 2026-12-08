@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:50:40.272Z",
+ "updated": "2026-12-08T22:07:27.294Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -27,7 +27,7 @@
    "web": {
     "naam": "Accountancy-Fiscaliteit",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -57,7 +57,7 @@
    "web": {
     "naam": "AI & Data Engineer",
     "type": "Bachelor",
-    "opleiding": "Toegepaste Informatica"
+    "opleiding": ""
    }
   },
   {
@@ -479,7 +479,7 @@
    "web": {
     "naam": "Farmaceutische en Biologische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Biomedische Laboratoriumtechnologie"
    }
   },
   {
@@ -508,7 +508,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -603,7 +603,7 @@
    "web": {
     "naam": "Global Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -923,7 +923,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1301,7 +1301,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1547,7 +1547,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -2158,7 +2158,7 @@
    "web": {
     "naam": "Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -2247,7 +2247,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
