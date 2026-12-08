@@ -273,7 +273,7 @@
     startB: () => startQ("B"),
 
     resultA: () => { const o = state.opleiding, r = regelsVoor(o); return blok(o, [
-      sectie(T("slcTitel"), slcTekst(o), "", (o.mail ? slcKnop(o) : paginaKnop(o, true)) + (r.knop ? knop(r.knop.label, { href: volUrl(r.knop.url), sec: true }) : ""), null, true,
+      sectie(T("slcTitel"), slcTekst(o), o.mail ? slcDetail(o) : "", (o.mail ? slcKnop(o) : paginaKnop(o, true)) + (r.knop ? knop(r.knop.label, { href: volUrl(r.knop.url), sec: true }) : ""), null, true,
         r.februaristart && o.url && startKeuze(o).soort !== "dicht" ? `<p class="extra">${link(T("februaristartLink"), o.url.split("#")[0] + "#februaristart")}</p>` : ""),
       startSectieA(o),
       sectie(T("meerWeten"), "", "", "", [paginaLink(o)].concat(startKeuze(o).soort === "dicht" ? [] : [vast("inschrijven", o)], [vast("vrijstellingen")]).concat(r.links.map(l => link(l.label, volUrl(l.url)))))]); },
