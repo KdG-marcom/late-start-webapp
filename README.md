@@ -99,6 +99,7 @@ Het bestand heeft vier delen:
 
 | Onderdeel | Effect op het scherm van die opleiding |
 |---|---|
+| `"geenVolgLes": true` | Verbergt de knop "Volg een les" op het scherm "Volgend academiejaar" |
 | `"februaristart": true` | Extra link in het witte blok, naar het blok `#februaristart` op de opleidingspagina |
 | `"knop": { "label": "…", "url": "…" }` | Extra knop naast "Stuur een mail" |
 | `"starten": ["…", "…"]` | Vervangt de bullets onder "Kan je nu nog starten?" (eerste regel in het vet) |

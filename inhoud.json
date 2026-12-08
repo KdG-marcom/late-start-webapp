@@ -170,7 +170,8 @@
         "  knop: { label, url }       -> extra knop naast 'Stuur een mail'",
         "  starten: [ regel, regel ]  -> vervangt de bullets onder 'Kan je nu nog starten?' (eerste regel staat in het vet)",
         "  extraTekst: tekst          -> extra alinea onder 'Kan je nu nog starten?'",
-        "  links: [ { label, url } ]  -> extra links onder 'Nog belangrijke informatie'"
+        "  links: [ { label, url } ]  -> extra links onder 'Nog belangrijke informatie'",
+        "  geenVolgLes: true          -> verbergt de knop 'Volg een les' op het scherm 'Volgend academiejaar'"
       ],
       "opleidingen": [
         "KMO-Management",
@@ -200,6 +201,14 @@
         "label": "Infomoment start februari",
         "url": "/opleidingen/infomoment-verkorte-educatieve-bachelor-en-graduaat-secundair-onderwijs-start-februari"
       }
+    },
+    {
+      "opleidingen": [
+        "Educatief Graduaat Secundair Onderwijs",
+        "Verkorte Educatieve Bachelor Secundair Onderwijs",
+        "Leraar Secundair Onderwijs - Extra vak"
+      ],
+      "geenVolgLes": true
     }
   ]
 }
