@@ -327,7 +327,7 @@
     toC: () => go("resultC"),
     toVoor: () => go("voor"),
     chooseThema: i => go("themaList", { thema: THEMA_NAMEN[i] }),
-    chooseFromThema: i => go("startA", { opleiding: THEMAS[state.thema][i] }),
+    chooseFromThema: i => { const o = THEMAS[state.thema][i]; go(richtingen(o).length ? "richting" : "startA", { opleiding: o }); },
     chooseOpl: i => go(richtingen(LIJST[i]).length ? "richting" : "startA", { opleiding: LIJST[i] }),
     chooseRichting: i => go("startA", { opleiding: richtingen(state.opleiding)[i] }),
     richtingGeen: () => go("startA"),
@@ -401,7 +401,7 @@
     if (a === "chooseOpl" && !richtingen(LIJST[i]).length) meldOpleiding(LIJST[i]);
     if (a === "chooseRichting") meldOpleiding(richtingen(state.opleiding)[i]);
     if (a === "richtingGeen") meldOpleiding(state.opleiding);
-    if (a === "chooseFromThema") meldOpleiding(THEMAS[state.thema][i]);
+    if (a === "chooseFromThema" && !richtingen(THEMAS[state.thema][i]).length) meldOpleiding(THEMAS[state.thema][i]);
     acts[a](i);
   });
 
