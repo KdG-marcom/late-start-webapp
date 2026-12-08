@@ -253,7 +253,12 @@
   // Afstudeerrichtingen: opleidingen waarvan de webpagina naar deze opleiding verwijst (geen varianten zoals "- Verkort").
   // Alleen gebruikt als de opleiding zelf geen mailadres van een SLC'er heeft.
   const richtingen = o => !o || o.mail ? [] : LIJST.filter(x => x !== o && x.web && plat(x.web.opleiding || "") === plat(o.naam) && x.naam.indexOf(" - ") < 0);
-  const alternatieven = v => v.kdg.map(id => OPL[id]).filter(Boolean);
+  // Aansluitende opleidingen. Een opleiding met afstudeerrichtingen (zie hierboven) maakt plaats voor die richtingen:
+  // staan er al richtingen in de lijst, dan valt ze gewoon weg; anders komen al haar richtingen in de plaats.
+  const alternatieven = v => { const alle = v.kdg.map(id => OPL[id]).filter(Boolean), uit = [];
+    alle.forEach(o => { const r = richtingen(o);
+      (!r.length ? [o] : r.some(x => alle.indexOf(x) >= 0) ? [] : r).forEach(x => { if (uit.indexOf(x) < 0) uit.push(x); }); });
+    return uit; };
 
   // ---------- Schermen ----------
   const screens = {
