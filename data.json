@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:39:52.099Z",
+ "updated": "2026-12-08T03:40:20.950Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -2438,7 +2438,12 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Werkstudenten",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recl4RtRhC3QBZmTg",
@@ -2484,12 +2489,7 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Vrije Kunsten",
-    "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
-   }
+   "lijst": true
   },
   {
    "id": "recXY72kvcmkDBP1g",
