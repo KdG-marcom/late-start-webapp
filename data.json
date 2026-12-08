@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:56:26.511Z",
+ "updated": "2026-12-08T03:32:29.138Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -20,7 +20,7 @@
     }
    ],
    "slc": [
-    "Igor Van Loock"
+    "Sophie Thoelen"
    ],
    "mail": "afi.slc@kdg.be",
    "lijst": true,
@@ -769,7 +769,7 @@
    "web": {
     "naam": "Internationaal Ondernemen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1742,7 +1742,8 @@
    "type": "Bachelor",
    "url": "https://www.kdg.be/rechtspraktijk",
    "themas": [
-    "Recht, financiën & accountancy"
+    "Recht, financiën & accountancy",
+    "Mens, gedrag & maatschappij"
    ],
    "start": [
     "september"
@@ -1771,7 +1772,8 @@
    "type": "Bachelor",
    "url": "https://www.kdg.be/opleidingen/bachelor-en-graduaatsopleidingen/bedrijfsmanagement/rechtspraktijk/rechtspraktijk-flextraject",
    "themas": [
-    "Recht, financiën & accountancy"
+    "Recht, financiën & accountancy",
+    "Mens, gedrag & maatschappij"
    ],
    "start": [
     "september"
@@ -2459,7 +2461,12 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Voertuigtechnieken",
+    "type": "Graduate (HBO5)",
+    "opleiding": ""
+   }
   },
   {
    "id": "recLtyRTKlo6T1894",
@@ -2482,12 +2489,7 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Vrije Kunsten",
-    "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
-   }
+   "lijst": true
   },
   {
    "id": "recXY72kvcmkDBP1g",
@@ -2660,7 +2662,8 @@
     "rec1vjnpb79XliuCu",
     "rec5lFp8BZleBR6N3",
     "recEZ4FrTpV0mg5QC",
-    "recC8obFXaHRGYJ6I"
+    "recC8obFXaHRGYJ6I",
+    "reckwL0ao20weSR96"
    ]
   },
   {
@@ -2668,7 +2671,8 @@
    "soort": "Professionele bachelor",
    "kdg": [
     "recpcD964rdzuOPgm",
-    "rec1vjnpb79XliuCu"
+    "rec1vjnpb79XliuCu",
+    "reckwL0ao20weSR96"
    ]
   },
   {
@@ -3199,7 +3203,8 @@
    "kdg": [
     "recC8obFXaHRGYJ6I",
     "rec5zZ682qZ5Yvceg",
-    "recbfXI6mc1WawDUT"
+    "recbfXI6mc1WawDUT",
+    "reckwL0ao20weSR96"
    ]
   },
   {
@@ -3283,7 +3288,8 @@
    "kdg": [
     "recbfXI6mc1WawDUT",
     "rec6JPMQNDPQMVYMP",
-    "recykThbbNNBizUGH"
+    "recykThbbNNBizUGH",
+    "reckwL0ao20weSR96"
    ]
   },
   {
@@ -4164,7 +4170,8 @@
    "kdg": [
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
-    "recpKemge6v1IX5Ru"
+    "recpKemge6v1IX5Ru",
+    "recWHgWp5bhxwOsUz"
    ]
   },
   {
