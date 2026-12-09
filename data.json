@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:41:03.998Z",
+ "updated": "2026-12-09T09:31:12.087Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -283,8 +283,7 @@
     }
    ],
    "slc": [
-    "Birgit Neeb",
-    "Leemans Ellen"
+    "Hanka Robbrecht"
    ],
    "mail": "om.slc@kdg.be",
    "lijst": true,
@@ -320,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": "Chemie (bachelor)"
+    "opleiding": ""
    }
   },
   {
@@ -347,8 +346,7 @@
     }
    ],
    "slc": [
-    "Birgit Neeb",
-    "Leemans Ellen"
+    "Hanka Robbrecht"
    ],
    "mail": "om.slc@kdg.be",
    "lijst": true,
@@ -442,8 +440,7 @@
     }
    ],
    "slc": [
-    "Birgit Neeb",
-    "Leemans Ellen"
+    "Hanka Robbrecht"
    ],
    "mail": "om.slc@kdg.be",
    "lijst": true,
@@ -508,7 +505,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -631,7 +628,7 @@
    "web": {
     "naam": "Grafisch Ontwerp",
     "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
+    "opleiding": ""
    }
   },
   {
@@ -1510,8 +1507,7 @@
     }
    ],
    "slc": [
-    "Birgit Neeb",
-    "Leemans Ellen"
+    "Hanka Robbrecht"
    ],
    "mail": "om.slc@kdg.be",
    "lijst": true,
@@ -1792,7 +1788,7 @@
    "web": {
     "naam": "Rechtspraktijk - Verkort",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -2247,7 +2243,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -2273,12 +2269,7 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
-    "type": "Educatieve bachelor",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recqu0nqqO5WbLbdy",
@@ -2405,7 +2396,12 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Projectstudenten",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recm9h3m3A5fP2LW8",
