@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:07:27.294Z",
+ "updated": "2026-12-09T06:41:03.998Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -57,7 +57,7 @@
    "web": {
     "naam": "AI & Data Engineer",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Toegepaste Informatica"
    }
   },
   {
@@ -1792,7 +1792,7 @@
    "web": {
     "naam": "Rechtspraktijk - Verkort",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -2247,7 +2247,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -2405,12 +2405,7 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Verpleegkunde - voor Projectstudenten",
-    "type": "Bachelor",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recm9h3m3A5fP2LW8",
@@ -2461,12 +2456,7 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Voertuigtechnieken",
-    "type": "Graduate (HBO5)",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recLtyRTKlo6T1894",
@@ -2489,12 +2479,7 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Vrije Kunsten",
-    "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
-   }
+   "lijst": true
   },
   {
    "id": "recXY72kvcmkDBP1g",
@@ -3712,7 +3697,12 @@
    "kdg": [
     "recWHgWp5bhxwOsUz",
     "recmYo7wyOmi3q2Re",
-    "recbfXI6mc1WawDUT"
+    "recbfXI6mc1WawDUT",
+    "rec758eaCgPWDTmQd",
+    "rec9CObonY4QxCSAi",
+    "reckwL0ao20weSR96",
+    "recC8obFXaHRGYJ6I",
+    "recZbKaTB5iVmHmGr"
    ]
   },
   {
