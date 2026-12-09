@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:31:12.087Z",
+ "updated": "2026-12-09T21:47:47.093Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Chemie (bachelor)"
    }
   },
   {
@@ -505,7 +505,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -628,7 +628,7 @@
    "web": {
     "naam": "Grafisch Ontwerp",
     "type": "Academische bachelor",
-    "opleiding": ""
+    "opleiding": "Beeldende Kunsten"
    }
   },
   {
@@ -2269,7 +2269,12 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
+    "type": "Educatieve bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recqu0nqqO5WbLbdy",
@@ -2363,12 +2368,7 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Verpleegkunde - Verkort",
-    "type": "Bachelor",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recSGLPS94B2BXAMT",
