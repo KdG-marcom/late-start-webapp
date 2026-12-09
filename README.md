@@ -126,7 +126,7 @@ Regels die met `_` beginnen, zijn uitleg en doen niets.
 
 ## Google Analytics
 
-De webapp meet drie dingen, volgens het meetplan van KdG (tabblad GA4): elk event heet `click` en krijgt `click_type`,
+De webapp meet vier dingen, volgens het meetplan van KdG (tabblad GA4): elk event heet `click` en krijgt `click_type`,
 `user_story` (`Studiekiezer`) en `language` mee.
 
 | Wat | `click_type` | Extra parameters | Hoe vaak |
@@ -134,6 +134,12 @@ De webapp meet drie dingen, volgens het meetplan van KdG (tabblad GA4): elk even
 | De webapp is gebruikt | `late_start_webapp` | geen | Eén keer per paginabezoek, bij de eerste klik |
 | Een thema is gekozen | `late_start_theme` | `late_start_theme_name` | Eén keer per thema per paginabezoek |
 | Een opleiding is bekeken | `late_start_course` | `study_area`, `specialisation`, `education_type`, `late_start_theme_name` | Eén keer per opleiding per paginabezoek |
+| Een knop is gebruikt | `late_start_button` | `click_text` | Bij elke klik op een knop of link in de webapp |
+
+`click_text` bevat het scherm en de tekst van de knop, gescheiden door ` | `, bijvoorbeeld `q1 | Nee` of `thema | Gezondheid`.
+Staat de knop in een blokje van een opleiding, dan volgt de naam van die opleiding: `resultA | e-mail | Marketing`.
+Een e-mailadres op een knop wordt vervangen door het woord `e-mail`, zodat er geen adressen in Analytics komen.
+`click_text` is in GA4 al een aangepaste dimensie, dus deze meting is meteen zichtbaar in rapporten.
 
 Een opleiding telt als bekeken wanneer iemand ze kiest in een lijst, of wanneer iemand in een blokje met een
 aansluitende opleiding op "Stuur een mail" of "Opleidingspagina" klikt.

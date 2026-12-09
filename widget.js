@@ -385,21 +385,32 @@
   const GA_EDUCATION_TYPE = { "Professionele bachelor": "Bachelor", "Educatieve bachelor": "Educatieve bachelor", "Academische bachelor": "Academische bachelor", "Graduaat": "Graduate (HBO5)" };
   const oplParams = o => { if (!o) return {}; const w = o.web || {}; const titel = w.naam || o.naam;
     return { study_area: w.opleiding || titel, specialisation: titel, education_type: w.type || GA_EDUCATION_TYPE[o.soort] || o.soort || o.type, late_start_theme_name: state.thema || (o.themas || [])[0] }; };
-  // Twee metingen, elk zonder dubbel tellen binnen één paginabezoek:
+  // Drie metingen zonder dubbel tellen binnen één paginabezoek, en daaronder een vierde die elke klik telt:
   // 1) de webapp is gebruikt (eerste klik), 2) welk thema iemand kiest (één keer per thema),
   // 3) welke opleiding iemand bekijkt (één keer per opleiding).
   let gebruikt = false; const geteld = {};
   function meldGebruik() { if (gebruikt) return; gebruikt = true; meld("late_start_webapp"); }
   function meldThema(t) { if (!t || geteld["thema:" + t]) return; geteld["thema:" + t] = true; meld("late_start_theme", { late_start_theme_name: t }); }
   function meldOpleiding(o) { if (!o || geteld[o.id]) return; geteld[o.id] = true; meld("late_start_course", oplParams(o)); }
+  // 4) welke knop iemand gebruikt: elke klik telt (hier dus wel meerdere keren per paginabezoek). click_text is op kdg.be al een
+  // aangepaste dimensie in GA4 en bevat "scherm | tekst van de knop", bv. "q1 | Nee"; bij een knop in een blokje van een opleiding
+  // komt de naam van die opleiding erachter. Eerst melden, dan pas navigeren: daarna is state.screen al het volgende scherm.
+  function meldKnop(el, extra) {
+    // De stukjes tekst van de knop met een spatie ertussen (naam, type, aantal); een e-mailadres gaat nooit naar Analytics.
+    const delen = []; const loop = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n;
+    while ((n = loop.nextNode())) { const t = n.nodeValue.replace(/\s+/g, " ").trim(); if (t) delen.push(t); }
+    const tekst = delen.join(" ").replace(/\S+@\S+/g, "e-mail"); if (!tekst) return;
+    meld("late_start_button", { click_text: [state.screen, tekst, extra].filter(Boolean).join(" | ") });
+  }
 
   app.addEventListener("click", e => {
     // Klik op "Stuur een mail" of een link in een blokje van een aansluitende opleiding: die opleiding registreren
     const l = e.target.closest("a[href]");
-    if (l && app.contains(l)) { meldGebruik(); const k = l.closest("[data-opl]"); if (k) meldOpleiding(OPL[k.dataset.opl]); return; }
+    if (l && app.contains(l)) { meldGebruik(); const k = l.closest("[data-opl]"); const o = k && OPL[k.dataset.opl]; meldKnop(l, o && o.naam); if (k) meldOpleiding(o); return; }
     const b = e.target.closest("[data-act]");
     if (!b || !app.contains(b)) return;
     meldGebruik();
+    meldKnop(b);
     const a = b.dataset.act;
     if (a === "back") return back();
     if (a === "restart") return restart();
