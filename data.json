@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:11:49.603Z",
+ "updated": "2026-12-13T15:56:57.455Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -27,7 +27,7 @@
    "web": {
     "naam": "Accountancy-Fiscaliteit",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -505,7 +505,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1543,7 +1543,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -2154,7 +2154,7 @@
    "web": {
     "naam": "Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -2335,12 +2335,7 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Verpleegkunde - Brugprogramma",
-    "type": "Bachelor",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recSbD44c32P9Kfls",
@@ -2368,7 +2363,12 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - Verkort",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recSGLPS94B2BXAMT",
