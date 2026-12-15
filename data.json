@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:25:51.712Z",
+ "updated": "2026-12-15T21:57:50.268Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -447,7 +447,7 @@
    "web": {
     "naam": "Event & Project Management",
     "type": "Bachelor",
-    "opleiding": "Organisatie en Management"
+    "opleiding": ""
    }
   },
   {
@@ -766,7 +766,7 @@
    "web": {
     "naam": "Internationaal Ondernemen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -975,7 +975,7 @@
      "verlies": false
     },
     {
-     "maand": "februari",
+     "maand": "juni",
      "verlies": true
     }
    ],
@@ -1008,7 +1008,7 @@
      "verlies": false
     },
     {
-     "maand": "februari",
+     "maand": "juni",
      "verlies": true
     }
    ],
@@ -1041,7 +1041,7 @@
      "verlies": false
     },
     {
-     "maand": "februari",
+     "maand": "juni",
      "verlies": true
     }
    ],
@@ -1074,7 +1074,7 @@
      "verlies": false
     },
     {
-     "maand": "februari",
+     "maand": "juni",
      "verlies": true
     }
    ],
@@ -1103,7 +1103,11 @@
    ],
    "late": [
     {
-     "maand": "februari",
+     "maand": "oktober",
+     "verlies": false
+    },
+    {
+     "maand": "juni",
      "verlies": true
     }
    ],
@@ -2851,7 +2855,9 @@
     "recqu0nqqO5WbLbdy",
     "recWKACPuoy4PiCU2",
     "recT2920lKQ9BkTVO",
-    "recImuqf5wD9d1imD"
+    "recImuqf5wD9d1imD",
+    "rec0BgN1ylZo01Td8",
+    "recblqFA3JRAckhPT"
    ]
   },
   {
@@ -2938,7 +2944,9 @@
     "recpzcxhfkg6gkf5p",
     "recIjctpDVPPXjOZo",
     "recbfXI6mc1WawDUT",
-    "recImuqf5wD9d1imD"
+    "recImuqf5wD9d1imD",
+    "rec0BgN1ylZo01Td8",
+    "recblqFA3JRAckhPT"
    ]
   },
   {
@@ -3084,7 +3092,9 @@
     "recqu0nqqO5WbLbdy",
     "recWKACPuoy4PiCU2",
     "recIjctpDVPPXjOZo",
-    "recImuqf5wD9d1imD"
+    "recImuqf5wD9d1imD",
+    "rec0BgN1ylZo01Td8",
+    "recblqFA3JRAckhPT"
    ]
   },
   {
@@ -3790,7 +3800,9 @@
     "recZqiDnegXT78PH3",
     "recpzcxhfkg6gkf5p",
     "recijnUMoZRV5hvJC",
-    "recbfXI6mc1WawDUT"
+    "recbfXI6mc1WawDUT",
+    "recblqFA3JRAckhPT",
+    "rec0BgN1ylZo01Td8"
    ]
   },
   {
