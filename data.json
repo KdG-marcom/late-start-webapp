@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:17:54.509Z",
+ "updated": "2026-12-17T19:11:14.826Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -57,7 +57,7 @@
    "web": {
     "naam": "AI & Data Engineer",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Toegepaste Informatica"
    }
   },
   {
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Chemie (bachelor)"
    }
   },
   {
@@ -353,7 +353,7 @@
    "web": {
     "naam": "Cross Media Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -476,7 +476,7 @@
    "web": {
     "naam": "Farmaceutische en Biologische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": "Biomedische Laboratoriumtechnologie"
+    "opleiding": ""
    }
   },
   {
@@ -505,7 +505,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -567,7 +567,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -1362,7 +1362,7 @@
    "web": {
     "naam": "Medische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": "Biomedische Laboratoriumtechnologie"
+    "opleiding": ""
    }
   },
   {
@@ -1547,7 +1547,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -1762,7 +1762,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1924,7 +1924,7 @@
    "web": {
     "naam": "Sociaal-Cultureel Werk",
     "type": "Bachelor",
-    "opleiding": "Sociaal Werk"
+    "opleiding": ""
    }
   },
   {
