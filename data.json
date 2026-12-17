@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:11:14.826Z",
+ "updated": "2026-12-17T22:47:12.092Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -476,7 +476,7 @@
    "web": {
     "naam": "Farmaceutische en Biologische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Biomedische Laboratoriumtechnologie"
    }
   },
   {
@@ -1924,7 +1924,7 @@
    "web": {
     "naam": "Sociaal-Cultureel Werk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Sociaal Werk"
    }
   },
   {
@@ -2273,7 +2273,12 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
+    "type": "Educatieve bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recqu0nqqO5WbLbdy",
