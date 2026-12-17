@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:07:56.890Z",
+ "updated": "2026-12-17T07:10:35.006Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -2158,7 +2158,7 @@
    "web": {
     "naam": "Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -2247,7 +2247,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -2273,7 +2273,12 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
+    "type": "Educatieve bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recqu0nqqO5WbLbdy",
