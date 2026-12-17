@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:10:35.006Z",
+ "updated": "2026-12-17T14:17:54.509Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -57,7 +57,7 @@
    "web": {
     "naam": "AI & Data Engineer",
     "type": "Bachelor",
-    "opleiding": "Toegepaste Informatica"
+    "opleiding": ""
    }
   },
   {
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": "Chemie (bachelor)"
+    "opleiding": ""
    }
   },
   {
@@ -353,7 +353,7 @@
    "web": {
     "naam": "Cross Media Management",
     "type": "Bachelor",
-    "opleiding": "Organisatie en Management"
+    "opleiding": ""
    }
   },
   {
@@ -505,7 +505,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -567,7 +567,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": "International Business Management"
+    "opleiding": ""
    }
   },
   {
@@ -1547,7 +1547,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -1762,7 +1762,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -2247,7 +2247,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -2273,12 +2273,7 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
-    "type": "Educatieve bachelor",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recqu0nqqO5WbLbdy",
