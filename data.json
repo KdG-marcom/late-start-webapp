@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:20:09.615Z",
+ "updated": "2026-12-18T19:09:13.408Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -766,7 +766,7 @@
    "web": {
     "naam": "Internationaal Ondernemen",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -954,7 +954,7 @@
    "web": {
     "naam": "Kunst- en Cultuurbemiddeling",
     "type": "Bachelor",
-    "opleiding": "Sociaal Werk"
+    "opleiding": ""
    }
   },
   {
