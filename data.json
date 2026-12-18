@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:47:12.092Z",
+ "updated": "2026-12-18T01:48:54.881Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -1362,7 +1362,7 @@
    "web": {
     "naam": "Medische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Biomedische Laboratoriumtechnologie"
    }
   },
   {
@@ -2273,12 +2273,7 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
-    "type": "Educatieve bachelor",
-    "opleiding": ""
-   }
+   "lijst": true
   },
   {
    "id": "recqu0nqqO5WbLbdy",
