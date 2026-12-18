@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:48:54.881Z",
+ "updated": "2026-12-18T07:20:09.615Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -636,7 +636,7 @@
    "naam": "Human Resources Management",
    "soort": "Professionele bachelor",
    "type": "Bachelor",
-   "url": "https://www.kdg.be/opleidingen/bachelor-en-graduaatsopleidingen/human-resources-management",
+   "url": "https://www.kdg.be/opleidingen/alle-bachelors-en-graduaten/human-resources-management",
    "themas": [
     "Business & management",
     "Mens, gedrag & maatschappij"
@@ -766,7 +766,7 @@
    "web": {
     "naam": "Internationaal Ondernemen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1310,7 +1310,7 @@
    "naam": "Medische Beeldvorming en Radiotherapie",
    "soort": "Professionele bachelor",
    "type": "Bachelor",
-   "url": "https://www.kdg.be/opleidingen/bachelor-en-graduaatsopleidingen/medische-beeldvorming-en-radiotherapie",
+   "url": "https://www.kdg.be/opleidingen/alle-bachelors-en-graduaten/medische-beeldvorming-en-radiotherapie",
    "themas": [
     "Gezondheid & zorg",
     "Wetenschappen & technologie"
@@ -1371,10 +1371,7 @@
    "soort": "Professionele bachelor",
    "type": "Bachelor",
    "url": "https://www.kdg.be/en/bachelor-multimedia-creative-technologies",
-   "themas": [
-    "Informatica",
-    "Kunst, media & creatie"
-   ],
+   "themas": [],
    "start": [
     "september"
    ],
@@ -1762,7 +1759,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1866,7 +1863,7 @@
    "naam": "Sociaal Werk - voor Werkstudenten",
    "soort": "Professionele bachelor",
    "type": "Bachelor",
-   "url": "https://www.kdg.be/opleidingen/bachelor-en-graduaatsopleidingen/sociaal-werk/sociaal-werk-voor-werkstudenten",
+   "url": "https://www.kdg.be/opleidingen/alle-bachelors-en-graduaten/sociaal-werk/sociaal-werk-voor-werkstudenten",
    "themas": [
     "Mens, gedrag & maatschappij"
    ],
@@ -2273,7 +2270,12 @@
     "Maruca Fabry"
    ],
    "mail": "maruca.fabry@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verkorte Educatieve Bachelor Secundair Onderwijs",
+    "type": "Educatieve bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recqu0nqqO5WbLbdy",
@@ -2334,14 +2336,19 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - Brugprogramma",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recSbD44c32P9Kfls",
    "naam": "Verpleegkunde - Verkort",
    "soort": "Professionele bachelor",
    "type": "Bachelor",
-   "url": "https://www.kdg.be/opleidingen/bachelor-en-graduaatsopleidingen/verpleegkunde/verpleegkunde-verkort",
+   "url": "https://www.kdg.be/opleidingen/alle-bachelors-en-graduaten/verpleegkunde/verpleegkunde-verkort",
    "themas": [
     "Gezondheid & zorg"
    ],
@@ -2362,14 +2369,19 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - Verkort",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recSGLPS94B2BXAMT",
    "naam": "Verpleegkunde - voor Projectstudenten",
    "soort": "Professionele bachelor",
    "type": "Bachelor",
-   "url": "https://www.kdg.be/opleidingen/bachelor-en-graduaatsopleidingen/verpleegkunde/verpleegkunde-voor-projectstudenten",
+   "url": "https://www.kdg.be/opleidingen/alle-bachelors-en-graduaten/verpleegkunde/verpleegkunde-voor-projectstudenten",
    "themas": [
     "Gezondheid & zorg"
    ],
@@ -2390,14 +2402,19 @@
     "Mark Willekens"
    ],
    "mail": "mark.willekens@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Verpleegkunde - voor Projectstudenten",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recm9h3m3A5fP2LW8",
    "naam": "Verpleegkunde - voor Werkstudenten",
    "soort": "Professionele bachelor",
    "type": "Bachelor",
-   "url": "https://www.kdg.be/opleidingen/bachelor-en-graduaatsopleidingen/verpleegkunde/verpleegkunde-voor-werkstudenten",
+   "url": "https://www.kdg.be/opleidingen/alle-bachelors-en-graduaten/verpleegkunde/verpleegkunde-voor-werkstudenten",
    "themas": [
     "Gezondheid & zorg"
    ],
