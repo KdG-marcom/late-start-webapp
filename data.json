@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:34:54.842Z",
+ "updated": "2026-12-19T23:35:54.347Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -290,7 +290,7 @@
    "web": {
     "naam": "Business & Languages",
     "type": "Bachelor",
-    "opleiding": "Organisatie en Management"
+    "opleiding": ""
    }
   },
   {
@@ -1362,7 +1362,7 @@
    "web": {
     "naam": "Medische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": "Biomedische Laboratoriumtechnologie"
+    "opleiding": ""
    }
   },
   {
@@ -1985,7 +1985,7 @@
    "web": {
     "naam": "Software Engineer",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Toegepaste Informatica"
    }
   },
   {
