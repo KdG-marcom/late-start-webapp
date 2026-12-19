@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:35:20.652Z",
+ "updated": "2026-12-19T20:34:54.842Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -447,7 +447,7 @@
    "web": {
     "naam": "Event & Project Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -1302,7 +1302,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1985,7 +1985,7 @@
    "web": {
     "naam": "Software Engineer",
     "type": "Bachelor",
-    "opleiding": "Toegepaste Informatica"
+    "opleiding": ""
    }
   },
   {
