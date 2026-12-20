@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:16:02.774Z",
+ "updated": "2026-12-20T22:39:20.952Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -920,7 +920,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1210,7 +1210,7 @@
    "web": {
     "naam": "Maatschappelijk Werk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Sociaal Werk"
    }
   },
   {
