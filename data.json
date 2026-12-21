@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:35:55.607Z",
+ "updated": "2026-12-21T07:56:43.717Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -57,7 +57,7 @@
    "web": {
     "naam": "AI & Data Engineer",
     "type": "Bachelor",
-    "opleiding": "Toegepaste Informatica"
+    "opleiding": ""
    }
   },
   {
@@ -505,7 +505,7 @@
    "web": {
     "naam": "Financiën en Verzekeringen",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1955,7 +1955,7 @@
    "web": {
     "naam": "Sociaal-Juridische Dienstverlening",
     "type": "Bachelor",
-    "opleiding": "Sociaal Werk"
+    "opleiding": ""
    }
   },
   {
