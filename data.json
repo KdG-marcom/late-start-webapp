@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:56:19.221Z",
+ "updated": "2026-12-22T19:14:01.391Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -57,7 +57,7 @@
    "web": {
     "naam": "AI & Data Engineer",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Toegepaste Informatica"
    }
   },
   {
@@ -290,7 +290,7 @@
    "web": {
     "naam": "Business & Languages",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -353,7 +353,7 @@
    "web": {
     "naam": "Cross Media Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -476,7 +476,7 @@
    "web": {
     "naam": "Farmaceutische en Biologische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Biomedische Laboratoriumtechnologie"
    }
   },
   {
@@ -1302,7 +1302,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1544,7 +1544,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -2244,7 +2244,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
