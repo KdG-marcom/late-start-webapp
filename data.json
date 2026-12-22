@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:14:01.391Z",
+ "updated": "2026-12-22T23:54:55.443Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -1210,7 +1210,7 @@
    "web": {
     "naam": "Maatschappelijk Werk",
     "type": "Bachelor",
-    "opleiding": "Sociaal Werk"
+    "opleiding": ""
    }
   },
   {
@@ -1302,7 +1302,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -1544,7 +1544,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -1789,7 +1789,7 @@
    "web": {
     "naam": "Rechtspraktijk - Verkort",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -2244,7 +2244,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
