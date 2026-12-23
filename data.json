@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:45:00.913Z",
+ "updated": "2026-12-23T19:20:53.521Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -567,7 +567,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -1544,7 +1544,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -1759,7 +1759,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
