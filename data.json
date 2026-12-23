@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:20:53.521Z",
+ "updated": "2026-12-23T23:48:22.365Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -920,7 +920,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1544,7 +1544,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -1985,7 +1985,7 @@
    "web": {
     "naam": "Software Engineer",
     "type": "Bachelor",
-    "opleiding": "Toegepaste Informatica"
+    "opleiding": ""
    }
   },
   {
