@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:44:12.928Z",
+ "updated": "2026-12-24T10:57:47.600Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -736,7 +736,7 @@
    "web": {
     "naam": "Infrastructure Engineer",
     "type": "Bachelor",
-    "opleiding": "Toegepaste Informatica"
+    "opleiding": ""
    }
   },
   {
@@ -954,7 +954,7 @@
    "web": {
     "naam": "Kunst- en Cultuurbemiddeling",
     "type": "Bachelor",
-    "opleiding": "Sociaal Werk"
+    "opleiding": ""
    }
   },
   {
@@ -1544,7 +1544,7 @@
    "web": {
     "naam": "Orthopedagogie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
@@ -2155,7 +2155,7 @@
    "web": {
     "naam": "Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
