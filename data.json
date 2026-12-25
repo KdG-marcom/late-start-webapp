@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:42:13.025Z",
+ "updated": "2026-12-25T09:33:57.637Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -567,7 +567,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": "International Business Management"
+    "opleiding": ""
    }
   },
   {
@@ -2244,7 +2244,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
