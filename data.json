@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:13:18.049Z",
+ "updated": "2026-12-25T02:42:13.025Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": "Chemie (bachelor)"
+    "opleiding": ""
    }
   },
   {
@@ -1302,7 +1302,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -2155,7 +2155,7 @@
    "web": {
     "naam": "Supply Chain Management",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -2244,7 +2244,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
