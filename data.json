@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:33:57.637Z",
+ "updated": "2026-12-25T16:53:01.322Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Chemie (bachelor)"
    }
   },
   {
@@ -353,7 +353,7 @@
    "web": {
     "naam": "Cross Media Management",
     "type": "Bachelor",
-    "opleiding": "Organisatie en Management"
+    "opleiding": ""
    }
   },
   {
@@ -567,7 +567,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -954,7 +954,7 @@
    "web": {
     "naam": "Kunst- en Cultuurbemiddeling",
     "type": "Bachelor",
-    "opleiding": "Sociaal Werk"
+    "opleiding": ""
    }
   },
   {
