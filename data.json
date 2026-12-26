@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:45:02.710Z",
+ "updated": "2026-12-26T23:05:38.720Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -27,7 +27,7 @@
    "web": {
     "naam": "Accountancy-Fiscaliteit",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Chemie (bachelor)"
    }
   },
   {
