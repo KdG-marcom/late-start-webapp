@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:15:44.929Z",
+ "updated": "2026-12-26T08:54:04.809Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -1362,7 +1362,7 @@
    "web": {
     "naam": "Medische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": "Biomedische Laboratoriumtechnologie"
+    "opleiding": ""
    }
   },
   {
@@ -2244,7 +2244,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": "Orthopedagogie"
+    "opleiding": ""
    }
   },
   {
