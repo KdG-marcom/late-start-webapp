@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:39:06.664Z",
+ "updated": "2026-12-26T19:45:02.710Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -27,7 +27,7 @@
    "web": {
     "naam": "Accountancy-Fiscaliteit",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": "Chemie (bachelor)"
+    "opleiding": ""
    }
   },
   {
@@ -567,7 +567,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "International Business Management"
    }
   },
   {
@@ -2244,7 +2244,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
