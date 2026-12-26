@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:54:04.809Z",
+ "updated": "2026-12-26T15:39:06.664Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -567,7 +567,7 @@
    "web": {
     "naam": "Global Business",
     "type": "Bachelor",
-    "opleiding": "International Business Management"
+    "opleiding": ""
    }
   },
   {
@@ -1362,7 +1362,7 @@
    "web": {
     "naam": "Medische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Biomedische Laboratoriumtechnologie"
    }
   },
   {
