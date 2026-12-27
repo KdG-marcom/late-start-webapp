@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:15:01.776Z",
+ "updated": "2026-12-27T20:51:52.073Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -766,7 +766,7 @@
    "web": {
     "naam": "Internationaal Ondernemen",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1302,7 +1302,7 @@
    "web": {
     "naam": "Marketing",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
