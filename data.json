@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:29:28.669Z",
+ "updated": "2026-12-27T09:15:01.776Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -23,7 +23,12 @@
     "Sophie Thoelen"
    ],
    "mail": "afi.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Accountancy-Fiscaliteit",
+    "type": "Bachelor",
+    "opleiding": "Bedrijfsmanagement"
+   }
   },
   {
    "id": "recGyiDrahaZ8JSOg",
@@ -48,7 +53,12 @@
     "Aurelie Van Reeth"
    ],
    "mail": "ti.slc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "AI & Data Engineer",
+    "type": "Bachelor",
+    "opleiding": "Toegepaste Informatica"
+   }
   },
   {
    "id": "rec126wKVHpGwSjlG",
@@ -73,7 +83,12 @@
     "Anne-Charlotte Peeters"
    ],
    "mail": "acs.scc@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Applied Computer Science",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "rec3ho2bGcqpcyjS3",
@@ -97,7 +112,12 @@
     "Ellen Lesage"
    ],
    "mail": "ellen.lesage@kdg.be",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Autotechnologie",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "rec02MNWBVfzerROT",
@@ -118,7 +138,12 @@
    ],
    "slc": [],
    "mail": "",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Basisverpleegkunde",
+    "type": "Graduate (HBO5)",
+    "opleiding": ""
+   }
   },
   {
    "id": "recIgCGs8TeF1cBp7",
@@ -141,7 +166,12 @@
    ],
    "slc": [],
    "mail": "",
-   "lijst": true
+   "lijst": true,
+   "web": {
+    "naam": "Bedrijfsmanagement",
+    "type": "Bachelor",
+    "opleiding": ""
+   }
   },
   {
    "id": "recEOINnfUxsJw2dg",
@@ -736,7 +766,7 @@
    "web": {
     "naam": "Internationaal Ondernemen",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -890,7 +920,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -924,7 +954,7 @@
    "web": {
     "naam": "Kunst- en Cultuurbemiddeling",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Sociaal Werk"
    }
   },
   {
@@ -1729,7 +1759,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -2214,7 +2244,7 @@
    "web": {
     "naam": "Toegepaste Jeugdcriminologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Orthopedagogie"
    }
   },
   {
@@ -2451,12 +2481,7 @@
     "Peggy Saey"
    ],
    "mail": "peggy.saey@kdg.be",
-   "lijst": true,
-   "web": {
-    "naam": "Vrije Kunsten",
-    "type": "Academische bachelor",
-    "opleiding": "Beeldende Kunsten"
-   }
+   "lijst": true
   },
   {
    "id": "recXY72kvcmkDBP1g",
