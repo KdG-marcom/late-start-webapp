@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:17:53.948Z",
+ "updated": "2026-12-29T08:38:57.733Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -920,7 +920,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": "Bedrijfsmanagement"
+    "opleiding": ""
    }
   },
   {
@@ -1759,7 +1759,7 @@
    "web": {
     "naam": "Rechtspraktijk",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
