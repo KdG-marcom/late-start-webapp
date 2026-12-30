@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:07:45.737Z",
+ "updated": "2026-12-30T23:31:36.408Z",
  "opleidingen": [
   {
    "id": "rec758eaCgPWDTmQd",
@@ -319,7 +319,7 @@
    "web": {
     "naam": "Chemie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Chemie (bachelor)"
    }
   },
   {
@@ -447,7 +447,7 @@
    "web": {
     "naam": "Event & Project Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Organisatie en Management"
    }
   },
   {
@@ -920,7 +920,7 @@
    "web": {
     "naam": "KMO-Management",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Bedrijfsmanagement"
    }
   },
   {
@@ -954,7 +954,7 @@
    "web": {
     "naam": "Kunst- en Cultuurbemiddeling",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Sociaal Werk"
    }
   },
   {
@@ -1362,7 +1362,7 @@
    "web": {
     "naam": "Medische Laboratoriumtechnologie",
     "type": "Bachelor",
-    "opleiding": ""
+    "opleiding": "Biomedische Laboratoriumtechnologie"
    }
   },
   {
